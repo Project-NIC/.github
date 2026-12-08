@@ -203,7 +203,7 @@ accelerators, and the whole body becomes the controller for a computer or a game
 aid for rehabilitation: a doctor sees which muscle works and how hard.
 **Coming soon™.** Well — not *that* soon.
 
-→ **[Project-NIC/NIC-Crazy_Ivan](https://github.com/Project-NIC/NIC-Crazy_Ivan)** — beta 0.63: two ADS1298 on every module, up to 288 channels, and the LSM6DSV16X held to the suit's clock, polyimide strips shielded on both faces, the units potted on the harness with connectors for assembly only, Mamka's converters at 1 MHz, Mrazík the cooling block, Nataša the headband with her cubs; still on paper, nothing built yet
+→ **[Project-NIC/NIC-Crazy_Ivan](https://github.com/Project-NIC/NIC-Crazy_Ivan)** — beta 0.64: two ADS1298 on every module, up to 288 channels, and the LSM6DSV16X held to the suit's clock, polyimide strips shielded on both faces, the units potted on the harness with connectors for assembly only, Mamka's converters at 1 MHz, Mrazík the cooling block, Nataša the headband with her cubs; still on paper, nothing built yet
 
 <details>
 <summary><b>The parts and every name</b> — the suit, the head, the family in the backpack, the assistants</summary>
