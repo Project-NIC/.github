@@ -339,7 +339,7 @@ projektů: napsané jednou, každý projekt si připne svou verzi. Jako první *
 bloky o velikosti sektoru, každý se svým CRC; proudy s vlastní rychlostí; každá hodnota popsaná
 přímo v souboru.
 
-→ **[Project-NIC/NIC-SDK](https://github.com/Project-NIC/NIC-SDK)** — 0.5.1: jádro MUF, jeho zapisovač a čtečka v C i v Pythonu, navzájem shodné bajt po bajtu; převod do GPX; MLF a NRC, jejich jádra v C i v Pythonu; MUF a MLF do miniSEED a IAGA-2002; měřicí nástroj NRC; další exporty a prohlížeč přijdou
+→ **[Project-NIC/NIC-SDK](https://github.com/Project-NIC/NIC-SDK)** — 0.5.2: jádro MUF, jeho zapisovač a čtečka v C i v Pythonu, navzájem shodné bajt po bajtu; převod do GPX; MLF a NRC, jejich jádra v C i v Pythonu; MUF a MLF do miniSEED a IAGA-2002; měřicí nástroj NRC; bootlog, jeden záznam pro každou jednotku; další exporty a prohlížeč přijdou
 
 <details>
 <summary><b>Části</b></summary>
@@ -349,6 +349,7 @@ přímo v souboru.
 | **MUF** | Matroshka Universal File — formát záznamu, jako první ho píše NIC-Tiros |
 | [**MLF**](https://github.com/Project-NIC/NIC-SDK/blob/main/MLF.md) | Matroshka Log File — dynamický kontejner vedle MUF: záznamy libovolné délky, kodek pro každý segment |
 | [**NRC**](https://github.com/Project-NIC/NIC-SDK/blob/main/NRC.md) | NIC Rice Codec — bezeztrátové celočíselné řady do jednoho bitového proudu, bez tabulky |
+| [**Bootlog**](https://github.com/Project-NIC/NIC-SDK/blob/main/BOOTLOG.md) | jeden záznam 64 B na každý start každé jednotky, posledních 64 přežije vypnutí; čte se jako stejný text, start na řádek |
 
 </details>
 

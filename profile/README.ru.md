@@ -341,7 +341,7 @@ README по-русски, остальные страницы по-англий�
 формат записи: блоки размером с сектор, каждый со своим CRC; потоки со своей частотой; каждое
 значение описано в самом файле.
 
-→ **[Project-NIC/NIC-SDK](https://github.com/Project-NIC/NIC-SDK)** — 0.5.1: ядро MUF, запись и чтение на C и на Python, совпадающие байт в байт; экспорт в GPX; MLF и NRC, их ядра на C и на Python; MUF и MLF в miniSEED и IAGA-2002; измерительный инструмент NRC; другие экспорты и просмотр — впереди
+→ **[Project-NIC/NIC-SDK](https://github.com/Project-NIC/NIC-SDK)** — 0.5.2: ядро MUF, запись и чтение на C и на Python, совпадающие байт в байт; экспорт в GPX; MLF и NRC, их ядра на C и на Python; MUF и MLF в miniSEED и IAGA-2002; измерительный инструмент NRC; журнал загрузки, одна запись для каждого устройства; другие экспорты и просмотр — впереди
 
 <details>
 <summary><b>Части</b></summary>
@@ -351,6 +351,7 @@ README по-русски, остальные страницы по-англий�
 | **MUF** | Matroshka Universal File — формат записи, первым его пишет NIC-Tiros |
 | [**MLF**](https://github.com/Project-NIC/NIC-SDK/blob/main/MLF.md) | Matroshka Log File — динамический контейнер рядом с MUF: записи любой длины, кодек на каждый сегмент |
 | [**NRC**](https://github.com/Project-NIC/NIC-SDK/blob/main/NRC.md) | NIC Rice Codec — целочисленные ряды без потерь в один битовый поток, без таблицы |
+| [**Журнал загрузки**](https://github.com/Project-NIC/NIC-SDK/blob/main/BOOTLOG.md) | одна запись 64 Б на каждый запуск каждого устройства, последние 64 сохраняются при отключении питания; читается как один и тот же текст, запуск — строка |
 
 </details>
 
