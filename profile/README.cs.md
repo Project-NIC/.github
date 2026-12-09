@@ -201,7 +201,7 @@ Radxa ROCK 5T s vlastním NPU nebo až se dvěma AI akcelerátory Hailo-10H, a c
 stává ovladačem počítače nebo hry. Vedle toho pomůcka pro rehabilitaci: lékař vidí, který sval
 pracuje a jak silně. **Coming soon™.** No, zas *tak* brzy ne.
 
-→ **[Project-NIC/NIC-Crazy_Ivan](https://github.com/Project-NIC/NIC-Crazy_Ivan)** — beta 0.64: dva ADS1298 na každém modulu, až 288 kanálů, a LSM6DSV16X držený na taktu obleku, polyimidové pásky stíněné z obou stran, jednotky zalité na postroji a konektory jen na montáž, měniče Mamky na 1 MHz, Mrazík jako chladicí blok, čelenka Nataša s medvíďaty; stále na papíře, nic ještě není postaveno;
+→ **[Project-NIC/NIC-Crazy_Ivan](https://github.com/Project-NIC/NIC-Crazy_Ivan)** — beta 0.65: dva ADS1298 na každém modulu, až 288 kanálů, a LSM6DSV16X držený na taktu obleku, polyimidové pásky stíněné z obou stran, jednotky zalité na postroji a konektory jen na montáž, měniče Mamky na 1 MHz, Mrazík jako chladicí blok, čelenka Nataša s medvíďaty; stále na papíře, nic ještě není postaveno;
 README česky, ostatní stránky anglicky
 
 <details>
