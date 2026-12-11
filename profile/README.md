@@ -18,9 +18,9 @@
 
 **The storage, transport and viewer stack for small devices** — a crash-safe log format, optional
 compression and encryption, the bridges in and out, exporters for the seismic and geomagnetic
-networks, and a viewer. **Closed at v1.2 — the final version.**
+networks, and a viewer.
 
-→ **[Project-NIC/NIC-Arduino](https://github.com/Project-NIC/NIC-Arduino)**
+→ **[Project-NIC/NIC-Arduino](https://github.com/Project-NIC/NIC-Arduino)** — 1.2, closed: the final version
 
 <details>
 <summary><b>The modules</b> — eight</summary>
@@ -49,12 +49,8 @@ networks, and a viewer. **Closed at v1.2 — the final version.**
 **One self-contained measuring station for the solid Earth, the atmosphere and the ionosphere** —
 an enclosure with the head, the clock and the cards, and whatever units a site needs, all on one
 clocked bus. Swap the units and it is a different instrument on the same bus and the same code.
-**Version 0.5.2 — a design-stage concept:** every board described to the part, the code above the
-pins written and tested on a PC — the head's whole of it now — nothing built yet; new in 0.5,
-**Njord**, the air part, slow units beyond a cable's reach over LoRa.
-Its READMEs read in English, Czech and Russian.
 
-→ **[Project-NIC/NIC-Heimdall](https://github.com/Project-NIC/NIC-Heimdall)**
+→ **[Project-NIC/NIC-Heimdall](https://github.com/Project-NIC/NIC-Heimdall)** — 0.5.2, a concept: every board described to the part, the code above the pins written and tested on a PC, nothing built yet; Njord, the air part, slow units beyond a cable's reach over LoRa
 
 <details>
 <summary><b>The enclosure</b> — the head, the clock, the power, the cards, the transport</summary>
@@ -139,7 +135,7 @@ with a tubular linear generator at its centre, running at mechanical resonance r
 controlled speed. ~3 kW mechanical, 1–1,5 kW electrical; **twinned in anti-phase** it cancels ~88 %
 of its own vibration.
 
-→ **[Project-NIC/NIC-BumbleBee](https://github.com/Project-NIC/NIC-BumbleBee)**
+→ **[Project-NIC/NIC-BumbleBee](https://github.com/Project-NIC/NIC-BumbleBee)** — 0.5, a concept
 
 <br>
 
@@ -154,7 +150,7 @@ the head of a dog, a horse or a cow record how it moves, all on one common time:
 a computer, the whole record afterwards. To replace the cheap sensor sets sold today, at their price
 or below and better in any case; and, as an experiment, vibration on machines.
 
-→ **[Project-NIC/NIC-Strelka](https://github.com/Project-NIC/NIC-Strelka)** — beta 0.89: the whole design on paper, the boards described for drawing, the firmware built, the record on MUF, the application's base with its six menus, nothing run yet; 0.9 comes with the drawn boards
+→ **[Project-NIC/NIC-Strelka](https://github.com/Project-NIC/NIC-Strelka)** — 0.89, a concept: the whole design on paper, the boards described for drawing, the firmware built, the record on MUF, the application's base with its six menus, nothing run yet; 0.9 comes with the drawn boards
 
 <details>
 <summary><b>The parts</b> — the units, the commander, the boxes and the case, the docking, the application</summary>
@@ -201,9 +197,8 @@ socks, on a suit put together from pieces: a sleeve, a trouser leg, the torso, a
 motion go to a computer in the backpack, a Radxa ROCK 5T with its own NPU or up to two Hailo-10H AI
 accelerators, and the whole body becomes the controller for a computer or a game. Second, an
 aid for rehabilitation: a doctor sees which muscle works and how hard.
-**Coming soon™.** Well — not *that* soon.
 
-→ **[Project-NIC/NIC-Crazy_Ivan](https://github.com/Project-NIC/NIC-Crazy_Ivan)** — beta 0.65: two ADS1298 on every module, up to 288 channels, and the LSM6DSV16X held to the suit's clock, polyimide strips shielded on both faces, the units potted on the harness with connectors for assembly only, Mamka's converters at 1 MHz, Mrazík the cooling block, Nataša the headband with her cubs; still on paper, nothing built yet
+→ **[Project-NIC/NIC-Crazy_Ivan](https://github.com/Project-NIC/NIC-Crazy_Ivan)** — 0.65, a concept: two ADS1298 on every module, up to 288 channels, and the LSM6DSV16X held to the suit's clock, polyimide strips shielded on both faces, the units potted on the harness with connectors for assembly only, Mamka's converters at 1 MHz, Mrazík the cooling block, Nataša the headband with her cubs; still on paper, nothing built yet
 
 <details>
 <summary><b>The parts and every name</b> — the suit, the head, the family in the backpack, the assistants</summary>
@@ -274,7 +269,7 @@ and by Datel's knock which patch of a surface rings hollow.
 it, the mains or any tracer already plugged in; metal, iron told from copper; voltage; and heat by
 **Gradusnik**, the Báze's camera and thermal camera laid over each other.
 
-→ **[Project-NIC/NIC-Sluchalo](https://github.com/Project-NIC/NIC-Sluchalo)** — 0.5, on paper: Rys's purpose, requirements, architecture, physics roughly computed and parts; the Báze, the main board every tool plugs into, with its netlist and every clock; Netopýr's head with its own STM32H723, its netlist and the propeller; Datel's purpose and calculations; Klubok's purpose and requirements; nothing built or measured yet; next, the trials at a real wall and on a leak that decide them
+→ **[Project-NIC/NIC-Sluchalo](https://github.com/Project-NIC/NIC-Sluchalo)** — 0.5, a concept: Rys's requirements, its physics roughly computed and its parts; the Báze, the main board every tool plugs into, with its netlist and every clock; Netopýr's head with its own STM32H723, its netlist and the propeller; Datel's calculations; Klubok's requirements; nothing built or measured yet; next, the trials at a real wall and on a leak that decide them
 
 <details>
 <summary><b>The parts</b> — the spark, the lantern, the collective farm and the rest</summary>
@@ -312,7 +307,7 @@ position after it lands — until a receiver on the ground leads you to it, the 
 signal alone, a fox hunt. Ordinary parts, at a fraction of what such trackers are sold for. It
 steers nothing.
 
-→ **[Project-NIC/NIC-Tiros](https://github.com/Project-NIC/NIC-Tiros)** — 0.7, a concept: the purpose, the requirements, the architecture, the sums and the parts settled, the antennas chosen; the radio's frames, the settings, the boot log, the firmware's states and the receiver's page agreed, the firmware's core written and tested on a computer; no board drawn, nothing built yet
+→ **[Project-NIC/NIC-Tiros](https://github.com/Project-NIC/NIC-Tiros)** — 0.7, a concept: the requirements, the principle, the sums and the parts settled, the antennas chosen; the radio's frames, the settings, the boot log, the firmware's states and the receiver's page agreed, the firmware's core written and tested on a computer; no board drawn, nothing built yet
 
 <details>
 <summary><b>The parts</b> — the monkeys, the rocket man, the capsules</summary>
@@ -340,7 +335,7 @@ steers nothing.
 uses, written once and pinned by each project. First **MUF**, the record format: blocks of a
 sector, each with its CRC; streams at their own rates; every value described in the file itself.
 
-→ **[Project-NIC/NIC-SDK](https://github.com/Project-NIC/NIC-SDK)** — 0.5.2: MUF's core, its writer and reader in C and in Python, held to each other byte for byte; MUF to GPX; MLF and NRC, their cores in C and in Python; MUF and MLF to miniSEED and IAGA-2002; NRC's measuring tool; the boot log, one record for every unit; more exporters and a viewer to come
+→ **[Project-NIC/NIC-SDK](https://github.com/Project-NIC/NIC-SDK)** — 0.5.3, a concept: MUF's core, its writer and reader in C and in Python, held to each other byte for byte; MUF to GPX; MLF and NRC, their cores in C and in Python; MUF and MLF to miniSEED and IAGA-2002; NRC's measuring tool; the boot log, one record for every unit; more exporters and a viewer to come
 
 <details>
 <summary><b>The parts</b></summary>
@@ -360,7 +355,6 @@ sector, each with its CRC; streams at their own rates; every value described in 
 
 # ★ N.I.C. ★
 ## NIC — Native Intellect Community
-### Viva la résistance! ✊
 
 ---
 
@@ -377,7 +371,7 @@ NIC is a revolutionary movement of all comrades who are fed up with today's over
 
 *"Strength lies in simplicity."*
 
-★ **Viva la résistance!** ★
-
 ---
 [![License: MIT](https://img.shields.io/badge/License-MIT-red.svg)](https://opensource.org/licenses/MIT)
+
+Vive la résistance ! ✊

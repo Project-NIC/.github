@@ -18,9 +18,9 @@
 
 **Software pro ukládání, přenos a prohlížení dat z malých zařízení** — formát záznamu odolný proti
 výpadku, volitelná komprese a šifrování, mosty dovnitř a ven, exportéry pro seismické
-a geomagnetické sítě a prohlížeč. **Uzavřeno ve verzi 1.2 — finální verze.**
+a geomagnetické sítě a prohlížeč.
 
-→ **[Project-NIC/NIC-Arduino](https://github.com/Project-NIC/NIC-Arduino)**
+→ **[Project-NIC/NIC-Arduino](https://github.com/Project-NIC/NIC-Arduino)** — 1.2, uzavřeno: finální verze
 
 <details>
 <summary><b>Moduly</b> — osm</summary>
@@ -49,11 +49,8 @@ a geomagnetické sítě a prohlížeč. **Uzavřeno ve verzi 1.2 — finální v
 **Jedna soběstačná měřicí stanice pro pevnou Zemi, atmosféru a ionosféru** — skříň s centrálou,
 hodinami a kartami a k tomu jednotky, které daná lokalita potřebuje, vše na jedné taktované
 sběrnici. Vyměňte jednotky a je to jiný přístroj na stejné sběrnici a se stejným kódem.
-**Verze 0.5.2 — koncept ve fázi návrhu:** každá deska popsaná do poslední součástky, kód nad piny
-napsaný a otestovaný na počítači — u hlavy už celý — zatím nic postaveno; nově v 0.5 **Njord**,
-vzdušná část, pomalé jednotky přes LoRa tam, kam kabel nedosáhne. README jsou v angličtině, češtině a ruštině.
 
-→ **[Project-NIC/NIC-Heimdall](https://github.com/Project-NIC/NIC-Heimdall)**
+→ **[Project-NIC/NIC-Heimdall](https://github.com/Project-NIC/NIC-Heimdall)** — 0.5.2, koncept: každá deska popsaná do poslední součástky, kód nad piny napsaný a otestovaný na počítači, zatím nic postaveno; Njord, vzdušná část, pomalé jednotky přes LoRa tam, kam kabel nedosáhne
 
 <details>
 <summary><b>Skříň</b> — centrála, hodiny, napájení, karty, přenos</summary>
@@ -138,7 +135,7 @@ jedné ojnici s trubkovým lineárním generátorem uprostřed, běžící v mec
 v řízených otáčkách. ~3 kW mechanicky, 1–1,5 kW elektricky; **zdvojený v protifázi** potlačí ~88 %
 vlastních vibrací.
 
-→ **[Project-NIC/NIC-BumbleBee](https://github.com/Project-NIC/NIC-BumbleBee)**
+→ **[Project-NIC/NIC-BumbleBee](https://github.com/Project-NIC/NIC-BumbleBee)** — 0.5, koncept
 
 <br>
 
@@ -153,7 +150,7 @@ nebo krávy zaznamenávají, jak se zvíře hýbe, všechny na jednom společné
 v počítači, celý záznam potom. Má nahradit levné sady senzorů, které se dnes prodávají, za jejich
 cenu nebo levněji a v každém případě lépe; a pokusně i vibrace na strojích.
 
-→ **[Project-NIC/NIC-Strelka](https://github.com/Project-NIC/NIC-Strelka)** — beta 0.89: celý návrh na papíře, desky popsané pro kreslení, firmware sestavený, záznam ve formátu MUF, základ aplikace se šesti menu, nic zatím neběželo; 0.9 přijde s nakreslenými deskami
+→ **[Project-NIC/NIC-Strelka](https://github.com/Project-NIC/NIC-Strelka)** — 0.89, koncept: celý návrh na papíře, desky popsané pro kreslení, firmware sestavený, záznam ve formátu MUF, základ aplikace se šesti menu, nic zatím neběželo; 0.9 přijde s nakreslenými deskami
 
 <details>
 <summary><b>Části</b> — jednotky, velitel, krabičky a kufr, stykovka, aplikace</summary>
@@ -199,9 +196,9 @@ cenu nebo levněji a v každém případě lépe; a pokusně i vibrace na stroj�
 na obleku složeném z dílů: rukáv, nohavice, trup, čelenka. Vlastní signály svalů a pohyb těla jdou do počítače v batohu,
 Radxa ROCK 5T s vlastním NPU nebo až se dvěma AI akcelerátory Hailo-10H, a celé tělo se
 stává ovladačem počítače nebo hry. Vedle toho pomůcka pro rehabilitaci: lékař vidí, který sval
-pracuje a jak silně. **Coming soon™.** No, zas *tak* brzy ne.
+pracuje a jak silně.
 
-→ **[Project-NIC/NIC-Crazy_Ivan](https://github.com/Project-NIC/NIC-Crazy_Ivan)** — beta 0.65: dva ADS1298 na každém modulu, až 288 kanálů, a LSM6DSV16X držený na taktu obleku, polyimidové pásky stíněné z obou stran, jednotky zalité na postroji a konektory jen na montáž, měniče Mamky na 1 MHz, Mrazík jako chladicí blok, čelenka Nataša s medvíďaty; stále na papíře, nic ještě není postaveno;
+→ **[Project-NIC/NIC-Crazy_Ivan](https://github.com/Project-NIC/NIC-Crazy_Ivan)** — 0.65, koncept: dva ADS1298 na každém modulu, až 288 kanálů, a LSM6DSV16X držený na taktu obleku, polyimidové pásky stíněné z obou stran, jednotky zalité na postroji a konektory jen na montáž, měniče Mamky na 1 MHz, Mrazík jako chladicí blok, čelenka Nataša s medvíďaty; stále na papíře, nic ještě není postaveno;
 README česky, ostatní stránky anglicky
 
 <details>
@@ -273,7 +270,7 @@ které místo povrchu zní dutě.
 něm, ze sítě nebo z jakékoli zapojené hledačky vedení; kov, železo odlišené od mědi; napětí; a
 teplo **Gradusnikem**, kamerou a termokamerou Báze, jejichž obrazy se překrývají.
 
-→ **[Project-NIC/NIC-Sluchalo](https://github.com/Project-NIC/NIC-Sluchalo)** — 0.5, na papíře: účel, požadavky, architektura, hrubě spočítaná fyzika a součástky Rysa; Báze, hlavní deska, do které se zapojuje každý nástroj, s netlistem a všemi hodinami; hlava Netopýra s vlastním STM32H723, netlistem a vrtulí; účel a výpočty Datla; účel a požadavky Kluboku; nic ještě není postavené ani změřené; dál pokusy na skutečné zdi a na úniku, které to rozhodnou
+→ **[Project-NIC/NIC-Sluchalo](https://github.com/Project-NIC/NIC-Sluchalo)** — 0.5, koncept: požadavky Rysa, jeho hrubě spočítaná fyzika a součástky; Báze, hlavní deska, do které se zapojuje každý nástroj, s netlistem a všemi hodinami; hlava Netopýra s vlastním STM32H723, netlistem a vrtulí; výpočty Datla; požadavky Kluboku; nic ještě není postavené ani změřené; dál pokusy na skutečné zdi a na úniku, které to rozhodnou
 
 <details>
 <summary><b>Části</b> — jiskra, lucerna, kolchoz a ostatní</summary>
@@ -310,7 +307,7 @@ rychlosti do vlastní paměti; za letu živý náhled přes LoRa, po přistání
 přijímač na zemi k jednotce nedovede, posledních pár metrů jen podle signálu, jako hon na lišku.
 Běžné součástky, za zlomek ceny prodávaných lokátorů. Nic neřídí.
 
-→ **[Project-NIC/NIC-Tiros](https://github.com/Project-NIC/NIC-Tiros)** — 0.7, koncept: účel, požadavky, architektura, výpočty a součástky hotové, antény vybrané; rádiové rámce, nastavení, bootovací log, stavy firmwaru a stránka přijímače odsouhlasené, jádro firmwaru napsané a otestované na počítači; deska ještě nenakreslená, nic postaveno
+→ **[Project-NIC/NIC-Tiros](https://github.com/Project-NIC/NIC-Tiros)** — 0.7, koncept: požadavky, princip, výpočty a součástky hotové, antény vybrané; rádiové rámce, nastavení, bootovací log, stavy firmwaru a stránka přijímače odsouhlasené, jádro firmwaru napsané a otestované na počítači; deska ještě nenakreslená, nic postaveno
 
 <details>
 <summary><b>Části</b> — opičky, raketový konstruktér, kabiny</summary>
@@ -339,7 +336,7 @@ projektů: napsané jednou, každý projekt si připne svou verzi. Jako první *
 bloky o velikosti sektoru, každý se svým CRC; proudy s vlastní rychlostí; každá hodnota popsaná
 přímo v souboru.
 
-→ **[Project-NIC/NIC-SDK](https://github.com/Project-NIC/NIC-SDK)** — 0.5.2: jádro MUF, jeho zapisovač a čtečka v C i v Pythonu, navzájem shodné bajt po bajtu; převod do GPX; MLF a NRC, jejich jádra v C i v Pythonu; MUF a MLF do miniSEED a IAGA-2002; měřicí nástroj NRC; bootlog, jeden záznam pro každou jednotku; další exporty a prohlížeč přijdou
+→ **[Project-NIC/NIC-SDK](https://github.com/Project-NIC/NIC-SDK)** — 0.5.3, koncept: jádro MUF, jeho zapisovač a čtečka v C i v Pythonu, navzájem shodné bajt po bajtu; převod do GPX; MLF a NRC, jejich jádra v C i v Pythonu; MUF a MLF do miniSEED a IAGA-2002; měřicí nástroj NRC; bootlog, jeden záznam pro každou jednotku; další exporty a prohlížeč přijdou
 
 <details>
 <summary><b>Části</b></summary>
@@ -359,7 +356,6 @@ přímo v souboru.
 
 # ★ N.I.C. ★
 ## NIC — Native Intellect Community
-### Viva la résistance! ✊
 
 ---
 
@@ -376,7 +372,7 @@ NIC je revoluční hnutí všech soudruhů a soudružek, kterým nevyhovuje dne�
 
 *"V jednoduchosti je síla."*
 
-★ **Viva la résistance!** ★
-
 ---
 [![License: MIT](https://img.shields.io/badge/License-MIT-red.svg)](https://opensource.org/licenses/MIT)
+
+Vive la résistance ! ✊
