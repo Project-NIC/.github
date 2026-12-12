@@ -295,7 +295,7 @@ napětí a proud pro kteroukoli hlavu; **Malčik**, ruční Iljič; a **Popov**,
 | **Ariadné**, **Klubok** | Ariadnina nit a kouzelné klubko, které ukazuje cestu: nit, jiskření a teplo v jedné hlavě, teplo **Gradusnikem**, teploměrem |
 | **Jezevec**, **Tlapa** | jezevec a jeho tlapa: kov v zemi, v podlaze a ve zdi |
 | **Malčik** | chlapec: ruční Iljič, jediný samostatný nástroj |
-| **Popov** | vysílač Iskry do vodiče |
+| **Popov** | Alexandr Popov, ruský vynálezce rádia: vysílač Iskry do vodiče |
 
 </details>
 
