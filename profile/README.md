@@ -335,6 +335,29 @@ steers nothing.
 
 ---
 
+# NIC-Agni
+
+**A room thermostat that nobody fiddles with** — a small box on the wall, on two AA cells for
+years: it keeps a room to a week's program by switching a boiler's input, up to 230 VAC; it is set
+over Bluetooth LE from a page in the phone, with a password that never goes over the air. No keypad
+and no code; taking the cells out or opening the box never leaves the heating on.
+
+→ **[Project-NIC/NIC-Agni](https://github.com/Project-NIC/NIC-Agni)** — 0.1, a concept: the requirements, the principle and the parts chosen; no board drawn, no firmware and no page written, nothing built yet
+
+<details>
+<summary><b>The parts</b> — the unit on the wall, the page in the phone</summary>
+
+| part | what it is |
+|---|---|
+| **the unit** | the box on the wall: the processor with its radio, a segment display, the sensor, a bistable relay with a changeover contact up to 230 VAC, a button |
+| **the page** | a web page in the phone's Chrome or Edge, installed as an app, which sets the unit over Bluetooth LE |
+
+</details>
+
+<br>
+
+---
+
 # NIC-SDK
 
 <p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-SDK.jpg" width="300" alt="SDK"/></p>

@@ -333,6 +333,29 @@ Běžné součástky, za zlomek ceny prodávaných lokátorů. Nic neřídí.
 
 ---
 
+# NIC-Agni
+
+**Pokojový termostat, ve kterém se nikdo nehrabe** — malá krabička na zdi, na dvě tužkové baterie
+na roky: drží místnost podle týdenního programu spínáním vstupu kotle, až 230 VAC; nastavuje se
+přes Bluetooth LE ze stránky v telefonu, heslem, které nikdy neletí vzduchem. Žádná klávesnice ani
+kód; vyndání baterií ani otevření krabice nikdy nenechá topení zapnuté.
+
+→ **[Project-NIC/NIC-Agni](https://github.com/Project-NIC/NIC-Agni)** — 0.1, koncept: požadavky, princip a součástky vybrané; deska nenakreslená, firmware ani stránka nenapsané, nic ještě nepostavené
+
+<details>
+<summary><b>Části</b> — zařízení na zdi, stránka v telefonu</summary>
+
+| část | co to je |
+|---|---|
+| **zařízení** | krabička na zdi: procesor s rádiem, segmentový displej, čidlo, bistabilní relé s přepínacím kontaktem do 230 VAC, tlačítko |
+| **stránka** | webová stránka v Chrome nebo Edge v telefonu, nainstalovaná jako aplikace, která zařízení nastavuje přes Bluetooth LE |
+
+</details>
+
+<br>
+
+---
+
 # NIC-SDK
 
 <p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-SDK.jpg" width="300" alt="SDK"/></p>
