@@ -296,7 +296,7 @@ Beside them **Iljič**, the voltage and the current for any head; **Malčik**, a
 | **Ariadné**, **Klubok** | Ariadne's thread and the magic ball that leads the way: the thread, sparking and heat in one head, the heat by **Gradusnik**, the thermometer |
 | **Jezevec**, **Tlapa** | the badger and its paw: metal in the ground, the floor and the wall |
 | **Malčik** | the boy: a hand-held Iljič, the one tool on its own |
-| **Popov** | Iskra's sender into a wire |
+| **Popov** | Alexander Popov, a Russian inventor of radio: Iskra's sender into a wire |
 
 </details>
 
