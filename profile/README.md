@@ -337,6 +337,8 @@ steers nothing.
 
 # NIC-Agni
 
+<p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-Agni.jpg" width="300" alt="Agni"/></p>
+
 **A room thermostat that nobody fiddles with** — a small box on the wall, on two AA cells for
 years: it keeps a room to a week's program by switching a boiler's input, up to 230 VAC; it is set
 over Bluetooth LE from a page in the phone, with a password that never goes over the air. No keypad

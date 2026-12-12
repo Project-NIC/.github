@@ -335,6 +335,8 @@ Běžné součástky, za zlomek ceny prodávaných lokátorů. Nic neřídí.
 
 # NIC-Agni
 
+<p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-Agni.jpg" width="300" alt="Agni"/></p>
+
 **Pokojový termostat, ve kterém se nikdo nehrabe** — malá krabička na zdi, na dvě tužkové baterie
 na roky: drží místnost podle týdenního programu spínáním vstupu kotle, až 230 VAC; nastavuje se
 přes Bluetooth LE ze stránky v telefonu, heslem, které nikdy neletí vzduchem. Žádná klávesnice ani
