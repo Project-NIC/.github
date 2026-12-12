@@ -337,20 +337,22 @@ Běžné součástky, za zlomek ceny prodávaných lokátorů. Nic neřídí.
 
 <p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-Agni.jpg" width="300" alt="Agni"/></p>
 
-**Pokojový termostat, ve kterém se nikdo nehrabe** — malá krabička na zdi, na dvě tužkové baterie
-na roky: drží místnost podle týdenního programu spínáním vstupu kotle, až 230 VAC; nastavuje se
-přes Bluetooth LE ze stránky v telefonu, heslem, které nikdy neletí vzduchem. Žádná klávesnice ani
-kód; vyndání baterií ani otevření krabice nikdy nenechá topení zapnuté.
+**Pokojový termostat, ve kterém se nikdo nehrabe** — malá krabička na zdi, na dvě tužkové baterie na
+roky: drží místnost podle týdenního programu spínáním vstupu kotle, až 230 VAC; nastavuje se přes
+Bluetooth LE ze stránky v telefonu, heslem, které nikdy neletí vzduchem, nebo z místní sítě Zigbee
+bez cloudu. Tlačítka jsou z výroby zamčená a žádný kód není; vyndání baterií ani otevření krabice
+nikdy nenechá topení zapnuté.
 
 → **[Project-NIC/NIC-Agni](https://github.com/Project-NIC/NIC-Agni)** — 0.1, koncept: požadavky, princip a součástky vybrané; deska nenakreslená, firmware ani stránka nenapsané, nic ještě nepostavené
 
 <details>
-<summary><b>Části</b> — zařízení na zdi, stránka v telefonu</summary>
+<summary><b>Části</b> — zařízení na zdi, stránka v telefonu, brána</summary>
 
 | část | co to je |
 |---|---|
-| **zařízení** | krabička na zdi: procesor s rádiem, segmentový displej, čidlo, bistabilní relé s přepínacím kontaktem do 230 VAC, tlačítko |
+| **zařízení** | krabička na zdi: modul ST s procesorem a rádiem, displej, čidlo, bistabilní relé s přepínacím kontaktem do 230 VAC, hlavní tlačítko a až šest dalších, jsou-li osazená |
 | **stránka** | webová stránka v Chrome nebo Edge v telefonu, nainstalovaná jako aplikace, která zařízení nastavuje přes Bluetooth LE |
+| **brána** | volitelná: brána Zigbee na místním počítači, nebo posluchač Bluetooth; zařízení jí hlásí a bere od ní nastavení |
 
 </details>
 
