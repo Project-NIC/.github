@@ -273,7 +273,7 @@ ze sítě nebo z jakékoli zapojené hledačky vedení; spoj nebo kabel, který 
 v zemi, v podlaze a ve zdi, železo odlišené od mědi, prstencem **Tlapou**. Vedle nich **Iljič**,
 napětí a proud pro kteroukoli hlavu; **Malčik**, ruční Iljič; a **Popov**, vysílač Iskry do vodiče.
 
-→ **[Project-NIC/NIC-Sluchalo](https://github.com/Project-NIC/NIC-Sluchalo)** — 0.5, koncept: Báze, hlavní deska, do které se zapojuje každý nástroj, s netlistem a všemi hodinami; požadavky Rysa, jeho hrubě spočítaná fyzika a součástky; hlava Netopýra Ucho s netlistem a vrtulí; požadavky a principy Ariadné a Jezevce; Iljič, Malčik a Popov rozhodnutí na papíře; zatím nic postavené ani změřené; dál zkoušky u skutečné zdi a na úniku, které je rozhodnou
+→ **[Project-NIC/NIC-Sluchalo](https://github.com/Project-NIC/NIC-Sluchalo)** — 0.6, koncept: Báze, hlavní deska, do které se zapojuje každý nástroj, s netlistem a všemi hodinami; požadavky Rysa, jeho hrubě spočítaná fyzika a součástky; hlava Netopýra Ucho s netlistem a vrtulí; požadavky a principy Ariadné a Jezevce; Iljič, Malčik a Popov rozhodnutí na papíře; zatím nic postavené ani změřené; dál zkoušky u skutečné zdi a na úniku, které je rozhodnou
 
 <details>
 <summary><b>Části</b> — jiskra, lucerna, kolchoz a ostatní</summary>

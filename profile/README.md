@@ -274,7 +274,7 @@ badger — metal in the ground, the floor and the wall, iron told from copper, b
 Beside them **Iljič**, the voltage and the current for any head; **Malčik**, a hand-held Iljič; and
 **Popov**, Iskra's sender into a wire.
 
-→ **[Project-NIC/NIC-Sluchalo](https://github.com/Project-NIC/NIC-Sluchalo)** — 0.5, a concept: the Báze, the main board every tool plugs into, with its netlist and every clock; Rys's requirements, its physics roughly computed and its parts; Netopýr's head Ucho with its netlist and the propeller; Ariadné's and Jezevec's requirements and principles; Iljič, Malčik and Popov decided on paper; nothing built or measured yet; next, the trials at a real wall and on a leak that decide them
+→ **[Project-NIC/NIC-Sluchalo](https://github.com/Project-NIC/NIC-Sluchalo)** — 0.6, a concept: the Báze, the main board every tool plugs into, with its netlist and every clock; Rys's requirements, its physics roughly computed and its parts; Netopýr's head Ucho with its netlist and the propeller; Ariadné's and Jezevec's requirements and principles; Iljič, Malčik and Popov decided on paper; nothing built or measured yet; next, the trials at a real wall and on a leak that decide them
 
 <details>
 <summary><b>The parts</b> — the spark, the lantern, the collective farm and the rest</summary>
