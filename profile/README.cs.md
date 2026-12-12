@@ -257,20 +257,23 @@ zdi vysílá; ruční hlava s deseti přijímači Wi-Fi se jednou otočí na ty�
 a kabel, trubka nebo ocelový profil mezi nimi se v obraze, který nakreslí, ukáže jako tvar. Každý
 přijímač jede na vlastním krystalu: obraz se kreslí jen z amplitud a zaostřuje ho vlna samotného
 vysílače. Hlava má průměr asi 18 cm: osm koupených dvoupásmových antén v kruhu a dvě uprostřed, na
-kovovém čele drženém 15 mm od zdi; všude hotové certifikované moduly. K tomu zkoušečka napětí.
+kovovém čele drženém 15 mm od zdi; všude hotové certifikované moduly.
 Každé nastavení i všechna surová data zůstávají otevřená.
 
-**A Netopýr s Datlem** — na stejném základu, **Bázi** (jedna jádrová deska s STM32N6, jeden
-sodíkový článek, jeden displej, kamera a termokamera, dva porty pro hlavy): akustická kamera, jejíž
-hlava nese 32 mikrofonů na vrtuli o průměru 14 cm, surově na 192 kHz, a ukáže, kudy uniká plyn pod
-tlakem nebo kde se opotřebovává ložisko, jako skvrnu přes obraz kamery, a po Datlově poklepu,
-které místo povrchu zní dutě.
+**A Netopýr s Datlem** — na stejném základu, **Bázi** (procesorový modul Forlinx FET3576-C, jeden
+Li-pol článek, 7" displej, kamera a termokamera, port pro hlavy): akustická kamera, jejíž hlava,
+**Ucho**, nese 64 mikrofonů na vrtuli o průměru 18 cm, jejichž surové bity jdou do Báze, a ukáže,
+kudy uniká plyn pod tlakem nebo kde se opotřebovává ložisko, jako skvrnu přes obraz kamery, a po
+Datlově poklepu, které místo povrchu zní dutě.
 
-**A Klubok**, kouzelné klubko, které ukazuje cestu — čtyři hledačky v jedné hlavě na Bázi: nit, tedy kabel sledovaný podle signálu na
-něm, ze sítě nebo z jakékoli zapojené hledačky vedení; kov, železo odlišené od mědi; napětí; a
-teplo **Gradusnikem**, kamerou a termokamerou Báze, jejichž obrazy se překrývají.
+**A Ariadné**, jejíž nit ukazuje cestu — tři hledačky v jedné hlavě na Bázi, držené jako hledačka
+vedení, s koncem **Klubokem**, kouzelným klubkem: nit, tedy kabel sledovaný podle signálu na něm,
+ze sítě nebo z jakékoli zapojené hledačky vedení; spoj nebo kabel, který jiskří; a teplo
+**Gradusnikem**, kamerou a termokamerou Báze, jejichž obrazy se překrývají. **A Jezevec** — kov
+v zemi, v podlaze a ve zdi, železo odlišené od mědi, prstencem **Tlapou**. Vedle nich **Iljič**,
+napětí a proud pro kteroukoli hlavu; **Malčik**, ruční Iljič; a **Popov**, vysílač Iskry do vodiče.
 
-→ **[Project-NIC/NIC-Sluchalo](https://github.com/Project-NIC/NIC-Sluchalo)** — 0.5, koncept: požadavky Rysa, jeho hrubě spočítaná fyzika a součástky; Báze, hlavní deska, do které se zapojuje každý nástroj, s netlistem a všemi hodinami; hlava Netopýra s vlastním STM32H723, netlistem a vrtulí; výpočty Datla; požadavky Kluboku; nic ještě není postavené ani změřené; dál pokusy na skutečné zdi a na úniku, které to rozhodnou
+→ **[Project-NIC/NIC-Sluchalo](https://github.com/Project-NIC/NIC-Sluchalo)** — 0.5, koncept: Báze, hlavní deska, do které se zapojuje každý nástroj, s netlistem a všemi hodinami; požadavky Rysa, jeho hrubě spočítaná fyzika a součástky; hlava Netopýra Ucho s netlistem a vrtulí; požadavky a principy Ariadné a Jezevce; Iljič, Malčik a Popov rozhodnutí na papíře; zatím nic postavené ani změřené; dál zkoušky u skutečné zdi a na úniku, které je rozhodnou
 
 <details>
 <summary><b>Části</b> — jiskra, lucerna, kolchoz a ostatní</summary>
@@ -283,13 +286,16 @@ teplo **Gradusnikem**, kamerou a termokamerou Báze, jejichž obrazy se překrý
 | **Kolchoz** | kolchoz: hlava — všechno, co se točí |
 | **Brigáda** | brigáda: osm přijímačů v kruhu, **Mužíků**, každý se svou anténou, **Kosou** |
 | **Předseda** | předseda: dvojice uprostřed se **Srpem** a **Molotem**, jedinými vysílači v hlavě |
-| **Gensek** | generální tajemník: jeden procesor nade vším — STM32N6 na hotové jádrové desce |
-| **Iljič** | Iljičova žárovka: zkoušečka napětí |
+| **Gensek** | generální tajemník: jeden procesor nade vším — FET3576-C Báze (Rockchip RK3576) |
+| **Iljič** | Iljičova žárovka: napětí a proud, jednotka pro kteroukoli hlavu |
 | **Pravda**, **Matjugalnik** | noviny a tlampač: displej a zvuk |
 | **Levša** | Leskovův levoruký kovář: konstrukce |
-| **Báze** | základ: hlavní deska, do které se zapojuje každý nástroj — Gensek, napájení, displej, **Gradusnik** (kamera a termokamera s překrytými obrazy), tlačítka a dva porty pro hlavy |
-| **Netopýr**, **Datel** | netopýr a strakapoud: akustická kamera na úniky plynů a její poklep na dutiny |
-| **Klubok** | kouzelné klubko, které ukazuje cestu: čtyři hledačky v jedné hlavě — nit, kov, napětí a teplo **Gradusnikem**, teploměrem |
+| **Báze** | základ: hlavní deska, do které se zapojuje každý nástroj — Gensek, napájení, displej, **Gradusnik** (kamera a termokamera s překrytými obrazy), tlačítka a port pro hlavy |
+| **Netopýr**, **Datel** | netopýr a strakapoud: akustická kamera na úniky plynů, její hlava **Ucho** a její poklep na dutiny |
+| **Ariadné**, **Klubok** | Ariadnina nit a kouzelné klubko, které ukazuje cestu: nit, jiskření a teplo v jedné hlavě, teplo **Gradusnikem**, teploměrem |
+| **Jezevec**, **Tlapa** | jezevec a jeho tlapa: kov v zemi, v podlaze a ve zdi |
+| **Malčik** | chlapec: ruční Iljič, jediný samostatný nástroj |
+| **Popov** | vysílač Iskry do vodiče |
 
 </details>
 

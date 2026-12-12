@@ -257,19 +257,24 @@ and a cable, a pipe or a steel stud between them shows as a shape in the picture
 receiver runs on its own crystal: the picture is drawn from amplitudes alone, the sender's own wave
 the reference that focuses it. The head is about 18 cm across: eight bought dual-band antennas in a
 ring and two in the middle, on a metal face held 15 mm off the wall; ready-made, certified modules
-throughout. Beside it a voltage tester. Every setting and all the raw data stay open.
+throughout. Every setting and all the raw data stay open.
 
-**And Netopýr, the bat, with Datel, the woodpecker** — on the same base, **the Báze** (one core board with
-an STM32N6, one sodium cell, one display, a camera and a thermal camera, two ports for heads): an
-acoustic camera whose head carries 32 microphones on a propeller 14 cm across, raw at 192 kHz, and
-shows where a gas under pressure escapes or a bearing wears, as a spot over the camera's picture,
-and by Datel's knock which patch of a surface rings hollow.
+**And Netopýr, the bat, with Datel, the woodpecker** — on the same base, **the Báze** (Forlinx's
+FET3576-C processor module, one Li-pol cell, a 7" display, a camera and a thermal camera, the port
+for heads): an acoustic camera whose head, **Ucho**, carries 64 microphones on a propeller 18 cm
+across, their raw bits sent to the Báze, and shows where a gas under pressure escapes or a bearing
+wears, as a spot over the camera's picture, and by Datel's knock which patch of a surface rings
+hollow.
 
-**And Klubok**, the magic ball of thread that leads the way — four finders in one head on the Báze: the thread, a cable followed by the signal on
-it, the mains or any tracer already plugged in; metal, iron told from copper; voltage; and heat by
-**Gradusnik**, the Báze's camera and thermal camera laid over each other.
+**And Ariadné**, whose thread leads the way — three finders in one head on the Báze, held like a
+cable locator, its end **Klubok**, the magic ball of thread: the thread, a cable followed by the
+signal on it, the mains or any tracer already plugged in; a joint or a cable sparking; and heat by
+**Gradusnik**, the Báze's camera and thermal camera laid over each other. **And Jezevec**, the
+badger — metal in the ground, the floor and the wall, iron told from copper, by a ring, **Tlapa**.
+Beside them **Iljič**, the voltage and the current for any head; **Malčik**, a hand-held Iljič; and
+**Popov**, Iskra's sender into a wire.
 
-→ **[Project-NIC/NIC-Sluchalo](https://github.com/Project-NIC/NIC-Sluchalo)** — 0.5, a concept: Rys's requirements, its physics roughly computed and its parts; the Báze, the main board every tool plugs into, with its netlist and every clock; Netopýr's head with its own STM32H723, its netlist and the propeller; Datel's calculations; Klubok's requirements; nothing built or measured yet; next, the trials at a real wall and on a leak that decide them
+→ **[Project-NIC/NIC-Sluchalo](https://github.com/Project-NIC/NIC-Sluchalo)** — 0.5, a concept: the Báze, the main board every tool plugs into, with its netlist and every clock; Rys's requirements, its physics roughly computed and its parts; Netopýr's head Ucho with its netlist and the propeller; Ariadné's and Jezevec's requirements and principles; Iljič, Malčik and Popov decided on paper; nothing built or measured yet; next, the trials at a real wall and on a leak that decide them
 
 <details>
 <summary><b>The parts</b> — the spark, the lantern, the collective farm and the rest</summary>
@@ -282,13 +287,16 @@ it, the mains or any tracer already plugged in; metal, iron told from copper; vo
 | **Kolchoz** | the collective farm: the head — everything that turns |
 | **Brigáda** | the work brigade: eight receivers in a ring, the **Mužíci**, each with its antenna, its **Kosa** |
 | **Předseda** | the chairman: the pair in the middle, with **Serp** and **Molot**, the only senders in the head |
-| **Gensek** | the general secretary: one processor over everything — an STM32N6 on a ready core board |
-| **Iljič** | Ilyich's lamp: the voltage tester |
+| **Gensek** | the general secretary: one processor over everything — the Báze's FET3576-C (the Rockchip RK3576) |
+| **Iljič** | Ilyich's lamp: the voltage and the current, a unit for any head |
 | **Pravda**, **Matjugalnik** | the newspaper and the loudhailer: the display and the sound |
 | **Levša** | Leskov's left-handed smith: the construction |
-| **Báze** | the base: the main board every tool plugs into — Gensek, the power, the display, **Gradusnik** (the camera and the thermal camera laid over each other), the buttons, and two ports for heads |
-| **Netopýr**, **Datel** | the bat and the woodpecker: the acoustic camera for gas leaks, and its knock for hollows |
-| **Klubok** | the magic ball of thread that leads the way: four finders in one head — the thread, metal, voltage, and heat by **Gradusnik**, the thermometer |
+| **Báze** | the base: the main board every tool plugs into — Gensek, the power, the display, **Gradusnik** (the camera and the thermal camera laid over each other), the buttons and the port for heads |
+| **Netopýr**, **Datel** | the bat and the woodpecker: the acoustic camera for gas leaks, its head **Ucho**, the ear, and its knock for hollows |
+| **Ariadné**, **Klubok** | Ariadne's thread and the magic ball that leads the way: the thread, sparking and heat in one head, the heat by **Gradusnik**, the thermometer |
+| **Jezevec**, **Tlapa** | the badger and its paw: metal in the ground, the floor and the wall |
+| **Malčik** | the boy: a hand-held Iljič, the one tool on its own |
+| **Popov** | Iskra's sender into a wire |
 
 </details>
 
