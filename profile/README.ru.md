@@ -198,7 +198,7 @@
 всё тело становится контроллером для компьютера или игры. А ещё помощь в реабилитации: врач
 видит, какая мышца работает и насколько сильно.
 
-→ **[Project-NIC/NIC-Crazy_Ivan](https://github.com/Project-NIC/NIC-Crazy_Ivan)** — 0.65, концепция: два ADS1298 на каждом модуле, до 288 каналов, и LSM6DSV16X на такте костюма, полиимидные ленты, экранированные с обеих сторон, блоки залиты гелем на сбруе и разъёмы только для сборки, преобразователи Мамки на 1 МГц, Mrazík — блок охлаждения, повязка Наташа с медвежатами; всё ещё на бумаге, ничего ещё не построено;
+→ **[Project-NIC/NIC-Crazy_Ivan](https://github.com/Project-NIC/NIC-Crazy_Ivan)** — 0.65, концепция: два ADS1298 на каждом модуле, до 288 каналов, и LSM6DSV16X на такте костюма, полиимидные ленты, экранированные с обеих сторон, блоки залиты гелем на сбруе и разъёмы только для сборки, преобразователи Mamka на 1 МГц, Mrazík — блок охлаждения, повязка Nataša с медвежатами; всё ещё на бумаге, ничего ещё не построено;
 README по-русски, остальные страницы по-английски
 
 <details>
@@ -209,20 +209,20 @@ README по-русски, остальные страницы по-англий�
 | [**Rubaška**](https://github.com/Project-NIC/NIC-Crazy_Ivan/tree/main/rubaska) | рубашка: сам костюм, части с измерительными модулями, Ребята, перчатка Vešč и носок Kurja nožka, электроды |
 | ↳ [**Kaščej**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/rubaska/CONSTRUCTION.md#harness-and-washing) | Кощей Бессмертный: сбруя, облегающий комбинезон с лентами и модулями, его полощут в чистой воде |
 | ↳ [**Strejda Al**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/rubaska/CONSTRUCTION.md#harness-and-washing) | дядя Эл, в честь Big Gay Al из «Южного парка»: тесный компрессионный комбинезон поверх Кощея, прижимает электроды к телу |
-| ↳ [**Rebjata**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/rubaska/HARDWARE.md#sensing-module) | ребята: измерительные модули, собственные дети Мамки, каждый из них Rebjonok; два ADS1298, 16 каналов ЭМГ и датчики движения |
+| ↳ [**Rebjata**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/rubaska/HARDWARE.md#sensing-module) | ребята: измерительные модули, собственные дети Mamka, каждый из них Rebjonok; два ADS1298, 16 каналов ЭМГ и датчики движения |
 | ↳ [**Staršaja**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/rubaska/HARDWARE.md#sensing-module) | старшая: главный процессор каждого измерительного блока, STM32H523 |
-| ↳ [**Bratiški**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/rubaska/HARDWARE.md#the-glove) | братишки: помощники Старшей на плате перчатки и носка, сейчас переключатели, по очереди подающие ей зоны датчиков движения |
+| ↳ [**Bratiški**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/rubaska/HARDWARE.md#the-glove) | братишки: помощники Staršaja на плате перчатки и носка, сейчас переключатели, по очереди подающие ей зоны датчиков движения |
 | ↳ [**Vešč**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/rubaska/HARDWARE.md#the-glove) | Вещь, рука семейки Аддамс: перчатка, одна плата на тыльной стороне кисти, 16 электродов и до 24 датчиков движения |
 | ↳ [**Kurja nožka**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/rubaska/HARDWARE.md#the-sock) | носок: плата перчатки для стопы, для босой ноги или тапочек |
 | [**Bogatyr**](https://github.com/Project-NIC/NIC-Crazy_Ivan/tree/main/bogatyr) | богатырь: правила, количества и датчики движения на теле; места электродов ждут совета специалистов |
 | [**Nataša**](https://github.com/Project-NIC/NIC-Crazy_Ivan/tree/main/natasa) | повязка: радары, камеры, свет, два микрофона, динамики, вибрация и кнопки |
 | [**Mamka**](https://github.com/Project-NIC/NIC-Crazy_Ivan/tree/main/mamka) | мама, базовая плата: такт всего костюма, Ethernet к компьютеру, драйверы линий и питание костюма |
 | ↳ [**Chodiki**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/mamka/HARDWARE.md#clock) | ходики, часы с гирями: единый такт, по которому снимает весь костюм |
-| ↳ [**Pupovina**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/porjadok/HARDWARE.md#links-between-boards) | пуповина: восемь линий от Мамки, обычно по одной на часть костюма, с питанием, тактом и данными |
-| ↳ [**Kormilica**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/mamka/HARDWARE.md#mamkas-own-supply) | кормилица: питание костюма на Мамке, преобразователи линий, которые кормят её детей |
-| [**Baťa**](https://github.com/Project-NIC/NIC-Crazy_Ivan/tree/main/bata) | батя, компьютер в рюкзаке: Radxa ROCK 5T, с Умницей, Hailo-10H, или только со своим NPU |
+| ↳ [**Pupovina**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/porjadok/HARDWARE.md#links-between-boards) | пуповина: восемь линий от Mamka, обычно по одной на часть костюма, с питанием, тактом и данными |
+| ↳ [**Kormilica**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/mamka/HARDWARE.md#mamkas-own-supply) | кормилица: питание костюма на Mamka, преобразователи линий, которые кормят её детей |
+| [**Baťa**](https://github.com/Project-NIC/NIC-Crazy_Ivan/tree/main/bata) | батя, компьютер в рюкзаке: Radxa ROCK 5T, с Umnica, Hailo-10H, или только со своим NPU |
 | ↳ [**Umnica**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/bata/HARDWARE.md#umnica) | умница: Hailo-10H, учёная дочь, которая думает за батю |
-| ↳ [**Borovičok**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/bata/HARDWARE.md#borovičok) | Старичок-Боровичок, муж Бабушки: компьютер Б, приложения и очки |
+| ↳ [**Borovičok**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/bata/HARDWARE.md#borovičok) | Старичок-Боровичок, муж Babuška: компьютер Б, приложения и очки |
 | ↳ [**Ďaďa Sem**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/bata/HARDWARE.md#ďaďa-sem) | дядя Сэм, живёт на чердаке и всё видит: камеры |
 | ↳ [**Storož**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/bata/SOFTWARE.md#storož) | сторож, наш Трон: когда ломается что-то роковое, останавливает семейство и говорит почему |
 | ↳ [**Budilnik**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/bata/SOFTWARE.md#budilnik) | будильник: фразой в наушниках будит того, кто оставил костюм в покое, а если никто не отзовётся, укладывает дом спать |
@@ -231,11 +231,11 @@ README по-русски, остальные страницы по-англий�
 | ↳ [**Perevodčica**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/porjadok/SOFTWARE.md#output) | переводчица: преобразователи выхода для Unreal, Unity, VRChat, лаборатории или робота |
 | [**Terem**](https://github.com/Project-NIC/NIC-Crazy_Ivan/tree/main/terem) | терем: плата в двух слотах M.2 у ROCK 5T, два его Hailo-10H, каждый со своим источником |
 | [**Babuška**](https://github.com/Project-NIC/NIC-Crazy_Ivan/tree/main/babuska) | бабушка: батарея и её BMS, рюкзак с жёстким корпусом |
-| ↳ [**Ključnica**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/babuska/HARDWARE.md#the-bms) | ключница: BMS, решает, что входит в кладовую Бабушки и что выходит; её кнопка включает и выключает костюм |
+| ↳ [**Ključnica**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/babuska/HARDWARE.md#the-bms) | ключница: BMS, решает, что входит в кладовую Babuška и что выходит; её кнопка включает и выключает костюм |
 | ↳ **Kommunalka** | коммуналка: рюкзак, где живёт вся семья и делит одну кухню |
-| ↳ [**Mrazík**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/babuska/CONSTRUCTION.md#mrazík) | Морозко: алюминиевый блок охлаждения вокруг компьютера и Мамки, пока плоский |
+| ↳ [**Mrazík**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/babuska/CONSTRUCTION.md#mrazík) | Морозко: алюминиевый блок охлаждения вокруг компьютера и Mamka, пока плоский |
 | [**Porjadok**](https://github.com/Project-NIC/NIC-Crazy_Ivan/tree/main/porjadok) | порядок: что действует для каждого модуля, процессор, прошивка и связи |
-| ↳ [**Pitanije**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/porjadok/HARDWARE.md#power) | питание, и еда, и электропитание: питание костюма от Бабушки до каждого модуля, с предохранителями и защитами |
+| ↳ [**Pitanije**](https://github.com/Project-NIC/NIC-Crazy_Ivan/blob/main/porjadok/HARDWARE.md#power) | питание, и еда, и электропитание: питание костюма от Babuška до каждого модуля, с предохранителями и защитами |
 | [**Soňa**](https://github.com/Project-NIC/NIC-Crazy_Ivan/tree/main/sona) | помощница для глухих: всё время слушает и вибрацией сообщает, что происходит вокруг |
 | [**Míša**](https://github.com/Project-NIC/NIC-Crazy_Ivan/tree/main/misa) | помощник, сторож: радары и камеры следят за препятствиями и предупреждают через наушники и повязку |
 | [**Taťána**](https://github.com/Project-NIC/NIC-Crazy_Ivan/tree/main/tatana) | помощница: печатает, что ей диктуют, и читает текст вслух, книги тоже |
