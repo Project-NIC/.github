@@ -20,7 +20,7 @@
 устойчивый к сбоям, необязательные сжатие и шифрование, мосты на вход и выход, экспортёры для
 сейсмических и геомагнитных сетей и просмотрщик.
 
-→ **[Project-NIC/NIC-Arduino](https://github.com/Project-NIC/NIC-Arduino)** — 1.2, закрыт: окончательная версия
+→ **[Project-NIC/NIC-Arduino](https://github.com/Project-NIC/NIC-Arduino)** — 1.2, закрыто: окончательная версия
 
 <details>
 <summary><b>Модули</b> — восемь</summary>
