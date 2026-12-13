@@ -343,7 +343,7 @@ Bluetooth LE ze stránky v telefonu, heslem, které nikdy neletí vzduchem, nebo
 bez cloudu. Tlačítka jsou z výroby zamčená a žádný kód není; vyndání baterií ani otevření krabice
 nikdy nenechá topení zapnuté.
 
-→ **[Project-NIC/NIC-Agni](https://github.com/Project-NIC/NIC-Agni)** — 0.1, koncept: požadavky, princip a součástky vybrané; deska nenakreslená, firmware ani stránka nenapsané, nic ještě nepostavené
+→ **[Project-NIC/NIC-Agni](https://github.com/Project-NIC/NIC-Agni)** — 0.2, koncept: požadavky, princip a součástky vybrané; deska nenakreslená, firmware ani stránka nenapsané, nic ještě nepostavené
 
 <details>
 <summary><b>Části</b> — zařízení na zdi, stránka v telefonu, brána</summary>

@@ -345,7 +345,7 @@ Bluetooth LE from a page in the phone, with a password that never goes over the 
 Zigbee network with no cloud. Its buttons are locked as it comes and there is no code; taking the
 cells out or opening the box never leaves the heating on.
 
-→ **[Project-NIC/NIC-Agni](https://github.com/Project-NIC/NIC-Agni)** — 0.1, a concept: the requirements, the principle and the parts chosen; no board drawn, no firmware and no page written, nothing built yet
+→ **[Project-NIC/NIC-Agni](https://github.com/Project-NIC/NIC-Agni)** — 0.2, a concept: the requirements, the principle and the parts chosen; no board drawn, no firmware and no page written, nothing built yet
 
 <details>
 <summary><b>The parts</b> — the unit on the wall, the page in the phone, the gateway</summary>
