@@ -340,21 +340,22 @@ steers nothing.
 <p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-Agni.jpg" width="300" alt="Agni"/></p>
 
 **A room thermostat that nobody fiddles with** — a small box on the wall, on two AA cells for years:
-it keeps a room to a week's program by switching a boiler's input, up to 230 VAC; it is set over
-Bluetooth LE from a page in the phone, with a password that never goes over the air, or from a local
-Zigbee network with no cloud. Its buttons are locked as it comes and there is no code; taking the
-cells out or opening the box never leaves the heating on.
+it keeps a room to a week's program by switching a boiler's input, up to 230 VAC; it is set at its
+own buttons, over Bluetooth LE from a page in the phone, with a password that never goes over the
+air, or from a local Zigbee or Thread network with no cloud. Its buttons may do everything as it
+comes; only the phone or the gateway locks them, and no code unlocks them; taking the cells out or
+opening the box never leaves the heating on.
 
-→ **[Project-NIC/NIC-Agni](https://github.com/Project-NIC/NIC-Agni)** — 0.2, a concept: the requirements, the principle and the parts chosen; no board drawn, no firmware and no page written, nothing built yet
+→ **[Project-NIC/NIC-Agni](https://github.com/Project-NIC/NIC-Agni)** — 0.3, a concept: the requirements, the principle and the parts chosen, the firmware written for the three versions of the module and compiled; no board drawn, the phone's page not written, no unit made, the firmware run on none
 
 <details>
 <summary><b>The parts</b> — the unit on the wall, the page in the phone, the gateway</summary>
 
 | part | what it is |
 |---|---|
-| **the unit** | the box on the wall: ST's module with the processor and its radio, a display, the sensor, a bistable relay with a changeover contact up to 230 VAC, the main button and up to six more if fitted |
+| **the unit** | the box on the wall: the processor and its radio in one module, in three versions ST's STM32WB5MMG, ST's STM32WBA5MMG or Fanstel's BM20E; a display, the sensor, a bistable relay with a changeover contact up to 230 VAC, five buttons in a cross, Menu in the middle, and a sixth, the function button, if fitted |
 | **the page** | a web page in the phone's Chrome or Edge, installed as an app, which sets the unit over Bluetooth LE |
-| **the gateway** | optional: a Zigbee gateway on a local computer, or a Bluetooth listener; the unit reports to it and takes its settings from it |
+| **the gateway** | optional: a Zigbee gateway on a local computer, on the BM20E a Matter controller with a Thread border router too, or a Bluetooth listener; the unit reports to any of them, takes settings from the Zigbee or the Matter gateway, and its program Z from the Zigbee gateway alone |
 
 </details>
 

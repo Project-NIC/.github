@@ -338,21 +338,22 @@ Běžné součástky, za zlomek ceny prodávaných lokátorů. Nic neřídí.
 <p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-Agni.jpg" width="300" alt="Agni"/></p>
 
 **Pokojový termostat, ve kterém se nikdo nehrabe** — malá krabička na zdi, na dvě tužkové baterie na
-roky: drží místnost podle týdenního programu spínáním vstupu kotle, až 230 VAC; nastavuje se přes
-Bluetooth LE ze stránky v telefonu, heslem, které nikdy neletí vzduchem, nebo z místní sítě Zigbee
-bez cloudu. Tlačítka jsou z výroby zamčená a žádný kód není; vyndání baterií ani otevření krabice
-nikdy nenechá topení zapnuté.
+roky: drží místnost podle týdenního programu spínáním vstupu kotle, až 230 VAC; nastavuje se
+tlačítky na ní, přes Bluetooth LE ze stránky v telefonu, heslem, které nikdy neletí vzduchem, nebo z
+místní sítě Zigbee nebo Thread bez cloudu. Tlačítka z výroby smějí všechno; zamkne je jen telefon
+nebo brána a žádný kód je neodemkne; vyndání baterií ani otevření krabice nikdy nenechá topení
+zapnuté.
 
-→ **[Project-NIC/NIC-Agni](https://github.com/Project-NIC/NIC-Agni)** — 0.2, koncept: požadavky, princip a součástky vybrané; deska nenakreslená, firmware ani stránka nenapsané, nic ještě nepostavené
+→ **[Project-NIC/NIC-Agni](https://github.com/Project-NIC/NIC-Agni)** — 0.3, koncept: požadavky, princip a součástky vybrané, firmware napsaný pro tři verze modulu a přeložený; deska nenakreslená, stránka pro telefon nenapsaná, žádné zařízení nepostavené, firmware na žádném neběžel
 
 <details>
 <summary><b>Části</b> — zařízení na zdi, stránka v telefonu, brána</summary>
 
 | část | co to je |
 |---|---|
-| **zařízení** | krabička na zdi: modul ST s procesorem a rádiem, displej, čidlo, bistabilní relé s přepínacím kontaktem do 230 VAC, hlavní tlačítko a až šest dalších, jsou-li osazená |
+| **zařízení** | krabička na zdi: procesor a rádio v jednom modulu, ve třech verzích ST STM32WB5MMG, ST STM32WBA5MMG nebo Fanstel BM20E; displej, čidlo, bistabilní relé s přepínacím kontaktem do 230 VAC, pět tlačítek do kříže, uprostřed Menu, a šesté, funkční, je-li osazené |
 | **stránka** | webová stránka v Chrome nebo Edge v telefonu, nainstalovaná jako aplikace, která zařízení nastavuje přes Bluetooth LE |
-| **brána** | volitelná: brána Zigbee na místním počítači, nebo posluchač Bluetooth; zařízení jí hlásí a bere od ní nastavení |
+| **brána** | volitelná: brána Zigbee na místním počítači, u BM20E i ovladač Matter s hraničním směrovačem Thread, nebo posluchač Bluetooth; zařízení hlásí každému z nich, nastavení bere od brány Zigbee nebo Matter a program Z jen od brány Zigbee |
 
 </details>
 
