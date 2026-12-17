@@ -344,7 +344,7 @@ místní sítě Zigbee nebo Thread bez cloudu. Tlačítka z výroby smějí vše
 nebo brána a žádný kód je neodemkne; vyndání baterií ani otevření krabice nikdy nenechá topení
 zapnuté.
 
-→ **[Project-NIC/NIC-Agni](https://github.com/Project-NIC/NIC-Agni)** — 0.3, koncept: požadavky, princip a součástky vybrané, firmware napsaný pro tři verze modulu a přeložený; deska nenakreslená, stránka pro telefon nenapsaná, žádné zařízení nepostavené, firmware na žádném neběžel
+→ **[Project-NIC/NIC-Agni](https://github.com/Project-NIC/NIC-Agni)** — 0.3, koncept: požadavky, princip a součástky vybrané, firmware napsaný pro tři verze modulu a přeložený, stránka pro telefon napsaná a vyzkoušená na počítači; deska nenakreslená, žádné zařízení nepostavené, firmware ani stránka na žádném neběžely
 
 <details>
 <summary><b>Části</b> — zařízení na zdi, stránka v telefonu, brána</summary>

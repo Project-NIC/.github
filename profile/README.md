@@ -346,7 +346,7 @@ air, or from a local Zigbee or Thread network with no cloud. Its buttons may do 
 comes; only the phone or the gateway locks them, and no code unlocks them; taking the cells out or
 opening the box never leaves the heating on.
 
-→ **[Project-NIC/NIC-Agni](https://github.com/Project-NIC/NIC-Agni)** — 0.3, a concept: the requirements, the principle and the parts chosen, the firmware written for the three versions of the module and compiled; no board drawn, the phone's page not written, no unit made, the firmware run on none
+→ **[Project-NIC/NIC-Agni](https://github.com/Project-NIC/NIC-Agni)** — 0.3, a concept: the requirements, the principle and the parts chosen, the firmware written for the three versions of the module and compiled, the phone's page written and tested on a computer; no board drawn, no unit made, neither run on one
 
 <details>
 <summary><b>The parts</b> — the unit on the wall, the page in the phone, the gateway</summary>
