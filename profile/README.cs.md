@@ -150,7 +150,7 @@ nebo krávy zaznamenávají, jak se zvíře hýbe, všechny na jednom společné
 v počítači, celý záznam potom. Má nahradit levné sady senzorů, které se dnes prodávají, za jejich
 cenu nebo levněji a v každém případě lépe; a pokusně i vibrace na strojích.
 
-→ **[Project-NIC/NIC-Strelka](https://github.com/Project-NIC/NIC-Strelka)** — 0.89, koncept: celý návrh na papíře, desky popsané pro kreslení, firmware sestavený, záznam ve formátu MUF, základ aplikace se šesti menu, nic zatím neběželo; 0.9 přijde s nakreslenými deskami
+→ **[Project-NIC/NIC-Strelka](https://github.com/Project-NIC/NIC-Strelka)** — 0.9, koncept: celý návrh na papíře, desky popsané pro kreslení, firmware sestavený, záznam ve formátu MUF, základ aplikace se šesti menu, nic zatím neběželo; čeká na desky, na kterých poběží, nakreslené desky přijdou po 0.9
 
 <details>
 <summary><b>Části</b> — jednotky, velitel, krabičky a kufr, stykovka, aplikace</summary>
@@ -313,7 +313,7 @@ rychlosti do vlastní paměti; za letu živý náhled přes LoRa, po přistání
 přijímač na zemi k jednotce nedovede, posledních pár metrů jen podle signálu, jako hon na lišku.
 Běžné součástky, za zlomek ceny prodávaných lokátorů. Nic neřídí.
 
-→ **[Project-NIC/NIC-Tiros](https://github.com/Project-NIC/NIC-Tiros)** — 0.7, koncept: požadavky, princip, výpočty a součástky hotové, antény vybrané; rádiové rámce, nastavení, bootovací log, stavy firmwaru a stránka přijímače odsouhlasené, jádro firmwaru napsané a otestované na počítači; deska ještě nenakreslená, nic postaveno
+→ **[Project-NIC/NIC-Tiros](https://github.com/Project-NIC/NIC-Tiros)** — 0.9, koncept: požadavky, princip, výpočty a součástky hotové, antény vybrané; rádiové rámce, nastavení, bootovací log, stavy firmwaru, stránka přijímače i jeho deska odsouhlasené, firmware napsaný, otestovaný na počítači a sestavený pro desky, včetně aktualizace jednotky přes SMP; čeká na desky, na kterých poběží, nakreslené desky přijdou po 0.9
 
 <details>
 <summary><b>Části</b> — opičky, raketový konstruktér, kabiny</summary>

@@ -150,7 +150,7 @@ the head of a dog, a horse or a cow record how it moves, all on one common time:
 a computer, the whole record afterwards. To replace the cheap sensor sets sold today, at their price
 or below and better in any case; and, as an experiment, vibration on machines.
 
-→ **[Project-NIC/NIC-Strelka](https://github.com/Project-NIC/NIC-Strelka)** — 0.89, a concept: the whole design on paper, the boards described for drawing, the firmware built, the record on MUF, the application's base with its six menus, nothing run yet; 0.9 comes with the drawn boards
+→ **[Project-NIC/NIC-Strelka](https://github.com/Project-NIC/NIC-Strelka)** — 0.9, a concept: the whole design on paper, the boards described for drawing, the firmware built, the record on MUF, the application's base with its six menus, nothing run yet; waiting for boards to run on, the drawn boards after 0.9
 
 <details>
 <summary><b>The parts</b> — the units, the commander, the boxes and the case, the docking, the application</summary>
@@ -315,7 +315,7 @@ position after it lands — until a receiver on the ground leads you to it, the 
 signal alone, a fox hunt. Ordinary parts, at a fraction of what such trackers are sold for. It
 steers nothing.
 
-→ **[Project-NIC/NIC-Tiros](https://github.com/Project-NIC/NIC-Tiros)** — 0.7, a concept: the requirements, the principle, the sums and the parts settled, the antennas chosen; the radio's frames, the settings, the boot log, the firmware's states and the receiver's page agreed, the firmware's core written and tested on a computer; no board drawn, nothing built yet
+→ **[Project-NIC/NIC-Tiros](https://github.com/Project-NIC/NIC-Tiros)** — 0.9, a concept: the requirements, the principle, the sums and the parts settled, the antennas chosen; the radio's frames, the settings, the boot log, the firmware's states, the receiver's page and its board agreed, the firmware written, tested on a computer and built for the boards, a unit's update by SMP among it; waiting for boards to run on, the drawn boards after 0.9
 
 <details>
 <summary><b>The parts</b> — the monkeys, the rocket man, the capsules</summary>
