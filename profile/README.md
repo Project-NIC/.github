@@ -371,7 +371,7 @@ opening the box never leaves the heating on.
 uses, written once and pinned by each project. First **MUF**, the record format: blocks of a
 sector, each with its CRC; streams at their own rates; every value described in the file itself.
 
-→ **[Project-NIC/NIC-SDK](https://github.com/Project-NIC/NIC-SDK)** — 0.5.4, a concept: MUF's core, its writer and reader in C and in Python, held to each other byte for byte; MUF to GPX; MLF and NRC, their cores in C and in Python; MUF and MLF to miniSEED and IAGA-2002; NRC's measuring tool; the boot log, one record for every unit; more exporters and a viewer to come
+→ **[Project-NIC/NIC-SDK](https://github.com/Project-NIC/NIC-SDK)** — 0.5.4, a concept: MUF's core, its writer and reader in C and in Python, held to each other byte for byte; MUF to GPX; MLF and NRC, their cores in C and in Python; MUF and MLF to miniSEED and IAGA-2002; NRC's measuring tool; the boot log, one record for every unit; the modules for a unit on Nordic's nRF54 and nPM1300 — the PMIC, the light, the fuel gauge and the VBUS gate; more exporters and a viewer to come
 
 <details>
 <summary><b>The parts</b></summary>
@@ -382,6 +382,7 @@ sector, each with its CRC; streams at their own rates; every value described in 
 | [**MLF**](https://github.com/Project-NIC/NIC-SDK/blob/main/MLF.md) | Matroshka Log File — the dynamic container beside MUF: records of any length, a codec per segment |
 | [**NRC**](https://github.com/Project-NIC/NIC-SDK/blob/main/NRC.md) | NIC Rice Codec — lossless integer series into one bit stream, no table |
 | [**The boot log**](https://github.com/Project-NIC/NIC-SDK/blob/main/BOOTLOG.md) | one record of 64 B for every start of every unit, the last 64 kept through power-off; read as the same text, a start a line |
+| [**The nRF modules**](https://github.com/Project-NIC/NIC-SDK/blob/main/NRF.md) | the PMIC, the two-coloured light and the fuel gauge for a unit on Nordic's nRF54 and nPM1300; the VBUS gate for its MCUboot |
 
 </details>
 
