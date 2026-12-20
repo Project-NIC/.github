@@ -371,7 +371,7 @@ opening the box never leaves the heating on.
 uses, written once and pinned by each project. First **MUF**, the record format: blocks of a
 sector, each with its CRC; streams at their own rates; every value described in the file itself.
 
-→ **[Project-NIC/NIC-SDK](https://github.com/Project-NIC/NIC-SDK)** — 0.5.3, a concept: MUF's core, its writer and reader in C and in Python, held to each other byte for byte; MUF to GPX; MLF and NRC, their cores in C and in Python; MUF and MLF to miniSEED and IAGA-2002; NRC's measuring tool; the boot log, one record for every unit; more exporters and a viewer to come
+→ **[Project-NIC/NIC-SDK](https://github.com/Project-NIC/NIC-SDK)** — 0.5.4, a concept: MUF's core, its writer and reader in C and in Python, held to each other byte for byte; MUF to GPX; MLF and NRC, their cores in C and in Python; MUF and MLF to miniSEED and IAGA-2002; NRC's measuring tool; the boot log, one record for every unit; more exporters and a viewer to come
 
 <details>
 <summary><b>The parts</b></summary>
