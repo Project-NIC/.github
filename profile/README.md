@@ -341,21 +341,21 @@ steers nothing.
 
 **A room thermostat that nobody fiddles with** — a small box on the wall, on two AA cells for years:
 it keeps a room to a week's program by switching a boiler's input, up to 230 VAC; it is set at its
-own buttons, over Bluetooth LE from a page in the phone, with a password that never goes over the
-air, or from a local Zigbee or Thread network with no cloud. Its buttons may do everything as it
-comes; only the phone or the gateway locks them, and no code unlocks them; taking the cells out or
-opening the box never leaves the heating on.
+own buttons, from a page in the phone over Bluetooth LE or by its USB cable, with a password that
+never goes over the air, or from a local Zigbee or Thread network with no cloud. Its buttons may do
+everything as it comes; only the phone or the gateway locks them, and no code unlocks them; taking
+the cells out or opening the box never leaves the heating on.
 
-→ **[Project-NIC/NIC-Agni](https://github.com/Project-NIC/NIC-Agni)** — 0.3, a concept: the requirements, the principle and the parts chosen, the firmware written for the three versions of the module and compiled, the phone's page written and tested on a computer; no board drawn, no unit made, neither run on one
+→ **[Project-NIC/NIC-Agni](https://github.com/Project-NIC/NIC-Agni)** — 0.9, a concept: the requirements, the principle and the parts chosen, the board written as nets for drawing, the firmware written for Fanstel's BM20E and built, the phone's page written and tested on a computer against the firmware; no board drawn, no unit made, neither run on one
 
 <details>
 <summary><b>The parts</b> — the unit on the wall, the page in the phone, the gateway</summary>
 
 | part | what it is |
 |---|---|
-| **the unit** | the box on the wall: the processor and its radio in one module, in three versions ST's STM32WB5MMG, ST's STM32WBA5MMG or Fanstel's BM20E; a display, the sensor, a bistable relay with a changeover contact up to 230 VAC, five buttons in a cross, Menu in the middle, and a sixth, the function button, if fitted |
-| **the page** | a web page in the phone's Chrome or Edge, installed as an app, which sets the unit over Bluetooth LE |
-| **the gateway** | optional: a Zigbee gateway on a local computer, on the BM20E a Matter controller with a Thread border router too, or a Bluetooth listener; the unit reports to any of them, takes settings from the Zigbee or the Matter gateway, and its program Z from the Zigbee gateway alone |
+| **the unit** | the box on the wall: the processor and its radio in one module, Fanstel's BM20E with Nordic's nRF54LM20A; a display, the sensor, a bistable relay with a changeover contact up to 230 VAC, five buttons in a cross, Menu in the middle, and a sixth, the function button, if fitted |
+| **the page** | a web page in the phone's Chrome or Edge, installed as an app, which sets the unit over Bluetooth LE, or by the USB cable from a computer or an Android phone, which also brings a new firmware |
+| **the gateway** | optional: a Zigbee gateway on a local computer, or a Matter controller with a Thread border router, or a Bluetooth listener; the unit reports to any of them, takes settings from the Zigbee or the Matter gateway, and its program Z from the Zigbee gateway alone |
 
 </details>
 

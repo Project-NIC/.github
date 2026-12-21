@@ -339,21 +339,21 @@ Běžné součástky, za zlomek ceny prodávaných lokátorů. Nic neřídí.
 
 **Pokojový termostat, ve kterém se nikdo nehrabe** — malá krabička na zdi, na dvě tužkové baterie na
 roky: drží místnost podle týdenního programu spínáním vstupu kotle, až 230 VAC; nastavuje se
-tlačítky na ní, přes Bluetooth LE ze stránky v telefonu, heslem, které nikdy neletí vzduchem, nebo z
-místní sítě Zigbee nebo Thread bez cloudu. Tlačítka z výroby smějí všechno; zamkne je jen telefon
-nebo brána a žádný kód je neodemkne; vyndání baterií ani otevření krabice nikdy nenechá topení
-zapnuté.
+tlačítky na ní, ze stránky v telefonu přes Bluetooth LE nebo kabelem USB, heslem, které nikdy neletí
+vzduchem, nebo z místní sítě Zigbee nebo Thread bez cloudu. Tlačítka z výroby smějí všechno; zamkne
+je jen telefon nebo brána a žádný kód je neodemkne; vyndání baterií ani otevření krabice nikdy
+nenechá topení zapnuté.
 
-→ **[Project-NIC/NIC-Agni](https://github.com/Project-NIC/NIC-Agni)** — 0.3, koncept: požadavky, princip a součástky vybrané, firmware napsaný pro tři verze modulu a přeložený, stránka pro telefon napsaná a vyzkoušená na počítači; deska nenakreslená, žádné zařízení nepostavené, firmware ani stránka na žádném neběžely
+→ **[Project-NIC/NIC-Agni](https://github.com/Project-NIC/NIC-Agni)** — 0.9, koncept: požadavky, princip a součástky vybrané, deska zapsaná jako spoje připravená ke kreslení, firmware napsaný pro Fanstel BM20E a přeložený, stránka pro telefon napsaná a na počítači vyzkoušená proti firmwaru; deska nenakreslená, žádné zařízení nepostavené, firmware ani stránka na žádném neběžely
 
 <details>
 <summary><b>Části</b> — zařízení na zdi, stránka v telefonu, brána</summary>
 
 | část | co to je |
 |---|---|
-| **zařízení** | krabička na zdi: procesor a rádio v jednom modulu, ve třech verzích ST STM32WB5MMG, ST STM32WBA5MMG nebo Fanstel BM20E; displej, čidlo, bistabilní relé s přepínacím kontaktem do 230 VAC, pět tlačítek do kříže, uprostřed Menu, a šesté, funkční, je-li osazené |
-| **stránka** | webová stránka v Chrome nebo Edge v telefonu, nainstalovaná jako aplikace, která zařízení nastavuje přes Bluetooth LE |
-| **brána** | volitelná: brána Zigbee na místním počítači, u BM20E i ovladač Matter s hraničním směrovačem Thread, nebo posluchač Bluetooth; zařízení hlásí každému z nich, nastavení bere od brány Zigbee nebo Matter a program Z jen od brány Zigbee |
+| **zařízení** | krabička na zdi: procesor a rádio v jednom modulu, Fanstel BM20E s Nordic nRF54LM20A; displej, čidlo, bistabilní relé s přepínacím kontaktem do 230 VAC, pět tlačítek do kříže, uprostřed Menu, a šesté, funkční, je-li osazené |
+| **stránka** | webová stránka v Chrome nebo Edge v telefonu, nainstalovaná jako aplikace, která zařízení nastavuje přes Bluetooth LE, nebo kabelem USB z počítače či z telefonu s Androidem, kterým přináší i nový firmware |
+| **brána** | volitelná: brána Zigbee na místním počítači, nebo ovladač Matter s hraničním směrovačem Thread, nebo posluchač Bluetooth; zařízení hlásí každému z nich, nastavení bere od brány Zigbee nebo Matter a program Z jen od brány Zigbee |
 
 </details>
 
