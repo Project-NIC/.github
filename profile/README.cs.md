@@ -46,9 +46,9 @@ a geomagnetické sítě a prohlížeč.
 
 <p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-Heimdall.jpg" width="300" alt="Heimdall"/></p>
 
-**Jedna soběstačná měřicí stanice pro pevnou Zemi, atmosféru a ionosféru** — skříň s centrálou,
-hodinami a kartami a k tomu jednotky, které daná lokalita potřebuje, vše na jedné taktované
-sběrnici. Vyměňte jednotky a je to jiný přístroj na stejné sběrnici a se stejným kódem.
+**Plně modulární měřicí systém pro sledování země, vzduchu a ionosféry** — jeden společný základ s
+řídicí jednotkou, přesnými hodinami, napájením a sběrnicemi a k němu jen ty měřicí moduly, které
+místo potřebuje. Moduly jdou přidat, odebrat nebo vyměnit a zbytek stanice zůstane stejný.
 
 → **[Project-NIC/NIC-Heimdall](https://github.com/Project-NIC/NIC-Heimdall)** — 0.5.2, koncept: každá deska popsaná do poslední součástky, kód nad piny napsaný a otestovaný na počítači, zatím nic postaveno; Njord, vzdušná část, pomalé jednotky přes LoRa tam, kam kabel nedosáhne
 

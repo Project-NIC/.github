@@ -46,9 +46,9 @@ networks, and a viewer.
 
 <p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-Heimdall.jpg" width="300" alt="Heimdall"/></p>
 
-**One self-contained measuring station for the solid Earth, the atmosphere and the ionosphere** —
-an enclosure with the head, the clock and the cards, and whatever units a site needs, all on one
-clocked bus. Swap the units and it is a different instrument on the same bus and the same code.
+**A fully modular measuring system for the ground, the air and the ionosphere** — one common base
+with the head, a precise clock, the power and the buses, and only the measuring modules that the
+site needs. A module can be added, removed or replaced, and the rest of the station stays as it is.
 
 → **[Project-NIC/NIC-Heimdall](https://github.com/Project-NIC/NIC-Heimdall)** — 0.5.2, a concept: every board described to the part, the code above the pins written and tested on a PC, nothing built yet; Njord, the air part, slow units beyond a cable's reach over LoRa
 
