@@ -78,7 +78,8 @@ site needs. A module can be added, removed or replaced, and the rest of the stat
 | [**Tesla**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/tesla) | lightning — VLF sferics, every impulse timed on the network clock | NodBus 7 |
 | ↳ [**Pip**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/tesla/pip) | longwave carriers — the D-region, and longwave time; Tesla's board | NodBus 12 |
 | ↳ [**Steinmetz**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/tesla/steinmetz) | faults on power lines, from a vehicle or a site; Tesla's board | NodBus 13 |
-| [**Marconi**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/marconi) | the HF ionosphere — transmitter levels 0,5–16 MHz, a passive ionogram | NodBus 4 |
+| [**Jansky**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/jansky) | the longwave band, 5–512 kHz, all at once — lightning, arcs on power lines, up to 1024 carriers, time codes, open weather texts | NodBus 14 |
+| [**Marconi**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/marconi) | the shortwave band, 0,5–30 MHz, all at once — the E and F regions: up to 1024 stations, sounders, fading, direction | NodBus 4 |
 | [**Sputnik**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/sputnik) | GNSS — total electron content, and the station's time when fitted | NodBus 8 |
 | [**Palatine**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/palatine) | the meteo base — four ModBus arms for the bought weather set and the house modules | NodBus 6 |
 | ↳ [**Chinook**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/palatine/chinook) | air quality — bought units on Palatine's arms | — |

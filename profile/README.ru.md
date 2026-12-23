@@ -79,7 +79,8 @@
 | [**Tesla**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/tesla) | молнии — сферики ОНЧ, каждый импульс привязан к часам сети | NodBus 7 |
 | ↳ [**Pip**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/tesla/pip) | длинноволновые несущие — область D и время по длинным волнам; плата Tesla | NodBus 12 |
 | ↳ [**Steinmetz**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/tesla/steinmetz) | повреждения на линиях электропередачи, с машины или с места; плата Tesla | NodBus 13 |
-| [**Marconi**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/marconi) | ионосфера в КВ-диапазоне — уровни передатчиков 0,5–16 MHz, пассивная ионограмма | NodBus 4 |
+| [**Jansky**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/jansky) | весь длинноволновый диапазон 5–512 kHz сразу — молнии, дуги на линиях электропередачи, до 1024 несущих, коды времени, открытые сводки погоды | NodBus 14 |
+| [**Marconi**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/marconi) | весь коротковолновый диапазон 0,5–30 MHz сразу — области E и F: до 1024 станций, зондирующие передатчики, замирания, направление | NodBus 4 |
 | [**Sputnik**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/sputnik) | GNSS — полное электронное содержание и время станции, если установлен | NodBus 8 |
 | [**Palatine**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/palatine) | метеобаза — четыре ветви ModBus для покупного метеокомплекта и собственных модулей | NodBus 6 |
 | ↳ [**Chinook**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/palatine/chinook) | качество воздуха — покупные блоки на ветвях Palatine | — |

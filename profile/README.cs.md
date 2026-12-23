@@ -78,7 +78,8 @@ místo potřebuje. Moduly jdou přidat, odebrat nebo vyměnit a zbytek stanice z
 | [**Tesla**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/tesla) | blesky — sferiky VLF, každý impulz časovaný podle hodin sítě | NodBus 7 |
 | ↳ [**Pip**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/tesla/pip) | nosné dlouhých vln — oblast D a čas z dlouhých vln; deska Tesly | NodBus 12 |
 | ↳ [**Steinmetz**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/tesla/steinmetz) | poruchy na elektrických vedeních, z vozidla nebo z lokality; deska Tesly | NodBus 13 |
-| [**Marconi**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/marconi) | ionosféra v pásmu KV — úrovně vysílačů 0,5–16 MHz, pasivní ionogram | NodBus 4 |
+| [**Jansky**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/jansky) | celé dlouhovlnné pásmo 5–512 kHz najednou — blesky, oblouky na elektrických vedeních, až 1024 nosných, časové kódy, veřejné zprávy o počasí | NodBus 14 |
+| [**Marconi**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/marconi) | celé krátkovlnné pásmo 0,5–30 MHz najednou — oblasti E a F: až 1024 stanic, sondovací vysílače, únik, směr | NodBus 4 |
 | [**Sputnik**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/sputnik) | GNSS — celkový obsah elektronů a čas stanice, je-li osazen | NodBus 8 |
 | [**Palatine**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/palatine) | meteorologický základ — čtyři větve ModBus pro kupovanou meteosadu a vlastní moduly | NodBus 6 |
 | ↳ [**Chinook**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/palatine/chinook) | kvalita ovzduší — kupované jednotky na větvích Palatine | — |
