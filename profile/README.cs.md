@@ -50,7 +50,7 @@ a geomagnetické sítě a prohlížeč.
 řídicí jednotkou, přesnými hodinami, napájením a sběrnicemi a k němu jen ty měřicí moduly, které
 místo potřebuje. Moduly jdou přidat, odebrat nebo vyměnit a zbytek stanice zůstane stejný.
 
-→ **[Project-NIC/NIC-Heimdall](https://github.com/Project-NIC/NIC-Heimdall)** — 0.5.2, koncept: každá deska popsaná do poslední součástky, kód nad piny napsaný a otestovaný na počítači, zatím nic postaveno; Njord, vzdušná část, pomalé jednotky přes LoRa tam, kam kabel nedosáhne
+→ **[Project-NIC/NIC-Heimdall](https://github.com/Project-NIC/NIC-Heimdall)** — 0.6, koncept: každá deska popsaná do poslední součástky, kód nad piny napsaný a otestovaný na počítači, zatím nic postaveno; Njord, vzdušná část, pomalé jednotky přes LoRa tam, kam kabel nedosáhne
 
 <details>
 <summary><b>Skříň</b> — centrála, hodiny, napájení, karty, přenos</summary>
@@ -62,7 +62,7 @@ místo potřebuje. Moduly jdou přidat, odebrat nebo vyměnit a zbytek stanice z
 | ↳ [**Polaris**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/kronos/polaris) | GNSS frontend Kronosu, kupovaný — přijímač jen pro čas a anténa na nosné desce | — |
 | [**Hermes**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/hermes) | převodník BMS/MPPT — čte pro centrálu kupovanou baterii a nabíječ | — |
 | [**Bifrost**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/bifrost) | master sběrnice NodBus — čtyři odbočky bod–bod, měď do 500 m, dál sklo | NodBus 2 |
-| ↳ [**Argus**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/bifrost/argus) | tatáž karta jako master NodBus mini — čtyři segmenty pro malé jednotky | NodBus 3 |
+| ↳ [**Argus**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/bifrost/argus) | tatáž karta jako master NodBus mini — čtyři segmenty, nejvýš šestnáct sond | NodBus 3 |
 | [**Galvani**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/galvani) | přenosová vrstva — jedenáct desek; vše, co opouští skříň, projde jednou z nich | — |
 | [**Mimir**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/mimir) | mini-Heimdall — centrála, hodiny, dvě karty, Palatine a Hermes na jedné desce | — |
 | [**Proteus**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/proteus) | nejmenší úplná centrála stanice, jedna deska do slotu 1-DIN — pro vozidlo nebo lokalitu s jednou jednotkou | — |
@@ -103,9 +103,9 @@ místo potřebuje. Moduly jdou přidat, odebrat nebo vyměnit a zbytek stanice z
 |---|---|---|
 | [**Njord**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/njord) | pomalé jednotky tam, kam kabel nedosáhne, na vlastním panelu a článku — do stanice, do internetu nebo přes LoRaWAN | — |
 | ↳ [**Iris**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/njord/iris) | přijímač ve stanici — MOD na větvi Palatine | ModBus 8 |
-| ↳ [**Arke**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/njord/iris/arke) | deska Iris jako větev ModBus v terénu — kupovaná čidla, Ceres, Sakura | — |
+| ↳ [**Arke**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/njord/arke) | velká polní jednotka — dvě větve ModBus s kupovanými čidly, Ceres, Sakura, vlastní 12V baterie | — |
 | ↳ [**Ratatoskr**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/njord/ratatoskr) | malá polní jednotka — teplota a vlhkost ve 2 m a v 5 cm, tlak, srážky | — |
-| ↳ [**Huginn**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/njord/huginn) | brána do internetu tam, kde žádná stanice nestojí | — |
+| ↳ [**Huginn**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/njord/huginn) | deska Iris v obyčejné krabici — brána do internetu tam, kde žádná stanice nestojí | — |
 
 </details>
 

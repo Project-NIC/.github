@@ -50,7 +50,7 @@ networks, and a viewer.
 with the head, a precise clock, the power and the buses, and only the measuring modules that the
 site needs. A module can be added, removed or replaced, and the rest of the station stays as it is.
 
-→ **[Project-NIC/NIC-Heimdall](https://github.com/Project-NIC/NIC-Heimdall)** — 0.5.2, a concept: every board described to the part, the code above the pins written and tested on a PC, nothing built yet; Njord, the air part, slow units beyond a cable's reach over LoRa
+→ **[Project-NIC/NIC-Heimdall](https://github.com/Project-NIC/NIC-Heimdall)** — 0.6, a concept: every board described to the part, the code above the pins written and tested on a PC, nothing built yet; Njord, the air part, slow units beyond a cable's reach over LoRa
 
 <details>
 <summary><b>The enclosure</b> — the head, the clock, the power, the cards, the transport</summary>
@@ -62,7 +62,7 @@ site needs. A module can be added, removed or replaced, and the rest of the stat
 | ↳ [**Polaris**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/kronos/polaris) | Kronos's GNSS front, bought — a time-only receiver and antenna on a carrier | — |
 | [**Hermes**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/hermes) | the BMS/MPPT converter — reads the bought pack and charger for the head | — |
 | [**Bifrost**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/bifrost) | the NodBus master — four point-to-point spurs, copper to 500 m, glass beyond | NodBus 2 |
-| ↳ [**Argus**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/bifrost/argus) | the same card as the NodBus mini master — four segments for the small units | NodBus 3 |
+| ↳ [**Argus**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/bifrost/argus) | the same card as the NodBus mini master — four segments, sixteen sondes at most | NodBus 3 |
 | [**Galvani**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/galvani) | the transport layer — eleven boards; anything that leaves the enclosure crosses one | — |
 | [**Mimir**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/mimir) | mini-Heimdall — the head, the clock, two cards, Palatine and Hermes on one PCB | — |
 | [**Proteus**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/proteus) | the smallest whole station head, one PCB in a 1-DIN slot — for a vehicle or a one-unit site | — |
@@ -103,9 +103,9 @@ site needs. A module can be added, removed or replaced, and the rest of the stat
 |---|---|---|
 | [**Njord**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/njord) | slow units beyond a cable's reach, on their own panel and cell — to the station, to the internet, or over LoRaWAN | — |
 | ↳ [**Iris**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/njord/iris) | the receiver at the station — a MOD on a Palatine arm | ModBus 8 |
-| ↳ [**Arke**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/njord/iris/arke) | Iris's board as a ModBus arm in the field — bought sensors, Ceres, Sakura | — |
+| ↳ [**Arke**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/njord/arke) | the large field unit — two ModBus arms of bought sensors, Ceres, Sakura, on its own 12 V pack | — |
 | ↳ [**Ratatoskr**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/njord/ratatoskr) | the small field unit — temperature and humidity at 2 m and 5 cm, pressure, rain | — |
-| ↳ [**Huginn**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/njord/huginn) | the gateway to the internet where no station stands | — |
+| ↳ [**Huginn**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/njord/huginn) | Iris's board in a plain box — the gateway to the internet where no station stands | — |
 
 </details>
 

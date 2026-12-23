@@ -51,7 +51,7 @@
 модули, которые нужны площадке. Модуль можно добавить, убрать или заменить, а остальная станция
 останется прежней.
 
-→ **[Project-NIC/NIC-Heimdall](https://github.com/Project-NIC/NIC-Heimdall)** — 0.5.2, концепция: каждая плата описана до последнего компонента, код над выводами написан и проверен на компьютере, пока ничего не построено; Njord, воздушная часть, медленные блоки по LoRa там, куда не доходит кабель
+→ **[Project-NIC/NIC-Heimdall](https://github.com/Project-NIC/NIC-Heimdall)** — 0.6, концепция: каждая плата описана до последнего компонента, код над выводами написан и проверен на компьютере, пока ничего не построено; Njord, воздушная часть, медленные блоки по LoRa там, куда не доходит кабель
 
 <details>
 <summary><b>Корпус</b> — центральный блок, часы, питание, карты, передача</summary>
@@ -63,7 +63,7 @@
 | ↳ [**Polaris**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/kronos/polaris) | GNSS-фронтенд Kronos, покупной — приёмник только для времени и антенна на плате-носителе | — |
 | [**Hermes**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/hermes) | преобразователь BMS/MPPT — читает для центрального блока покупную батарею и зарядное устройство | — |
 | [**Bifrost**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/bifrost) | мастер шины NodBus — четыре отвода точка–точка, медь до 500 m, дальше стекло | NodBus 2 |
-| ↳ [**Argus**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/bifrost/argus) | та же карта как мастер NodBus mini — четыре сегмента для малых блоков | NodBus 3 |
+| ↳ [**Argus**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/bifrost/argus) | та же карта как мастер NodBus mini — четыре сегмента, не более шестнадцати зондов | NodBus 3 |
 | [**Galvani**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/galvani) | транспортный уровень — одиннадцать плат; всё, что выходит из корпуса, проходит через одну из них | — |
 | [**Mimir**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/mimir) | mini-Heimdall — центральный блок, часы, две карты, Palatine и Hermes на одной плате | — |
 | [**Proteus**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/proteus) | самый маленький полный центральный блок станции, одна плата в слот 1-DIN — для машины или места с одним блоком | — |
@@ -104,9 +104,9 @@
 |---|---|---|
 | [**Njord**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/njord) | медленные блоки там, куда не доходит кабель, на своей панели и элементе — к станции, в интернет или через LoRaWAN | — |
 | ↳ [**Iris**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/njord/iris) | приёмник на станции — MOD на ветви Palatine | ModBus 8 |
-| ↳ [**Arke**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/njord/iris/arke) | плата Iris как ветвь ModBus в поле — покупные датчики, Ceres, Sakura | — |
+| ↳ [**Arke**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/njord/arke) | большой полевой блок — две ветви ModBus с покупными датчиками, Ceres, Sakura, своя батарея 12 В | — |
 | ↳ [**Ratatoskr**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/njord/ratatoskr) | малый полевой блок — температура и влажность на 2 м и 5 см, давление, осадки | — |
-| ↳ [**Huginn**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/njord/huginn) | шлюз в интернет там, где нет станции | — |
+| ↳ [**Huginn**](https://github.com/Project-NIC/NIC-Heimdall/tree/main/njord/huginn) | плата Iris в простом корпусе — шлюз в интернет там, где нет станции | — |
 
 </details>
 
