@@ -252,16 +252,14 @@ aid for rehabilitation: a doctor sees which muscle works and how hard.
 
 <p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-Sluchalo.jpg" width="300" alt="Sluchalo"/></p>
 
-**What is in a wall, seen by the shadow Wi-Fi casts through it** — a small box behind one face of
-the wall sends; a hand-held head with ten Wi-Fi receivers turns once on a rod held to the other face,
-and a cable, a pipe or a steel stud between them shows as a shape in the picture it draws. Every
-receiver runs on its own crystal: the picture is drawn from amplitudes alone, the sender's own wave
-the reference that focuses it. The head is about 18 cm across: eight bought dual-band antennas in a
-ring and two in the middle, on a metal face held 15 mm off the wall; ready-made, certified modules
-throughout. Every setting and all the raw data stay open.
+**What is in a wall, seen by the shadow Wi-Fi casts through it** — a hand-held head with eleven
+Wi-Fi receivers turns on a rod held to one face of the wall; a small box on the other side sends. A
+cable, a pipe or a steel stud between them dims the field, and the head maps where. Every receiver
+runs on its own crystal: the picture is drawn from amplitudes alone. Every setting and all the raw
+data stay open to whoever uses it.
 
 **And Netopýr, the bat, with Datel, the woodpecker** — on the same base, **the Báze** (Forlinx's
-FET3576-C processor module, one Li-pol cell, a 7" display, a camera and a thermal camera, the port
+FET3576J-C processor module, one Li-pol cell, a 7" display, a camera and a thermal camera, the port
 for heads): an acoustic camera whose head, **Ucho**, carries 64 microphones on a propeller 18 cm
 across, their raw bits sent to the Báze, and shows where a gas under pressure escapes or a bearing
 wears, as a spot over the camera's picture, and by Datel's knock which patch of a surface rings
@@ -284,11 +282,11 @@ Beside them **Iljič**, the voltage and the current for any head; **Malčik**, a
 |---|---|
 | **Iskra** | the spark: the sender behind the wall, two crossed antennas taking turns |
 | **Rys** | the lynx, which sees through walls: the tool held to the wall — Valenki and Kolchoz |
-| **Valenki** | the felt boots: the undercarriage — **Kuří nožka**, the rod the head turns on, and the grip |
+| **Valenki** | the felt boots: the undercarriage — **Nožka**, the rod the head turns on, and the grip |
 | **Kolchoz** | the collective farm: the head — everything that turns |
-| **Brigáda** | the work brigade: eight receivers in a ring, the **Mužíci**, each with its antenna, its **Kosa** |
-| **Předseda** | the chairman: the pair in the middle, with **Serp** and **Molot**, the only senders in the head |
-| **Gensek** | the general secretary: one processor over everything — the Báze's FET3576-C (the Rockchip RK3576) |
+| **Brigáda** | the work brigade: nine receivers in a row, the **Mužíci**, each with its antenna, its **Kosa** |
+| **Předseda** | the chairman: the crossed pair at the row's end, with **Serp** and **Molot**, the only senders in the head |
+| **Gensek** | the general secretary: one processor over everything — the Báze's FET3576J-C (the Rockchip RK3576J) |
 | **Iljič** | Ilyich's lamp: the voltage and the current, a unit for any head |
 | **Pravda**, **Matjugalnik** | the newspaper and the loudhailer: the display and the sound |
 | **Levša** | Leskov's left-handed smith: the construction |

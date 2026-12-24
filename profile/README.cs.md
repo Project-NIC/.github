@@ -253,15 +253,13 @@ README česky, ostatní stránky anglicky
 
 <p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-Sluchalo.jpg" width="300" alt="Sluchalo"/></p>
 
-**Co je ve zdi, poznané podle stínu, který skrz ni vrhá Wi-Fi** — malá krabička za jednou stranou
-zdi vysílá; ruční hlava s deseti přijímači Wi-Fi se jednou otočí na tyčce přitlačené k druhé straně
-a kabel, trubka nebo ocelový profil mezi nimi se v obraze, který nakreslí, ukáže jako tvar. Každý
-přijímač jede na vlastním krystalu: obraz se kreslí jen z amplitud a zaostřuje ho vlna samotného
-vysílače. Hlava má průměr asi 18 cm: osm koupených dvoupásmových antén v kruhu a dvě uprostřed, na
-kovovém čele drženém 15 mm od zdi; všude hotové certifikované moduly.
-Každé nastavení i všechna surová data zůstávají otevřená.
+**Co je ve zdi, poznané podle stínu, který skrz ni vrhá Wi-Fi** — ruční hlava s jedenácti přijímači
+Wi-Fi se otáčí na tyčce přitlačené k jedné straně zdi, malá krabička na druhé straně vysílá.
+Kabel, trubka nebo ocelový profil mezi nimi pole zeslabí a hlava zmapuje kde. Každý přijímač jede
+na vlastním krystalu: obraz se kreslí jen z amplitud. Každé nastavení i všechna surová data
+zůstávají otevřená tomu, kdo s ní pracuje.
 
-**A Netopýr s Datlem** — na stejném základu, **Bázi** (procesorový modul Forlinx FET3576-C, jeden
+**A Netopýr s Datlem** — na stejném základu, **Bázi** (procesorový modul Forlinx FET3576J-C, jeden
 Li-pol článek, 7" displej, kamera a termokamera, port pro hlavy): akustická kamera, jejíž hlava,
 **Ucho**, nese 64 mikrofonů na vrtuli o průměru 18 cm, jejichž surové bity jdou do Báze, a ukáže,
 kudy uniká plyn pod tlakem nebo kde se opotřebovává ložisko, jako skvrnu přes obraz kamery, a po
@@ -283,11 +281,11 @@ napětí a proud pro kteroukoli hlavu; **Malčik**, ruční Iljič; a **Popov**,
 |---|---|
 | **Iskra** | jiskra: vysílač za zdí, dvě zkřížené antény, které se střídají |
 | **Rys** | rys, který vidí skrz zdi: přístroj přiložený ke zdi — Valenki a Kolchoz |
-| **Valenki** | válenky: podvozek — **Kuří nožka**, tyčka, na které se hlava točí, a rukojeť |
+| **Valenki** | válenky: podvozek — **Nožka**, tyčka, na které se hlava točí, a rukojeť |
 | **Kolchoz** | kolchoz: hlava — všechno, co se točí |
-| **Brigáda** | brigáda: osm přijímačů v kruhu, **Mužíků**, každý se svou anténou, **Kosou** |
-| **Předseda** | předseda: dvojice uprostřed se **Srpem** a **Molotem**, jedinými vysílači v hlavě |
-| **Gensek** | generální tajemník: jeden procesor nade vším — FET3576-C Báze (Rockchip RK3576) |
+| **Brigáda** | brigáda: devět přijímačů v řadě, **Mužíků**, každý se svou anténou, **Kosou** |
+| **Předseda** | předseda: zkřížená dvojice na konci řady se **Srpem** a **Molotem**, jedinými vysílači v hlavě |
+| **Gensek** | generální tajemník: jeden procesor nade vším — FET3576J-C Báze (Rockchip RK3576J) |
 | **Iljič** | Iljičova žárovka: napětí a proud, jednotka pro kteroukoli hlavu |
 | **Pravda**, **Matjugalnik** | noviny a tlampač: displej a zvuk |
 | **Levša** | Leskovův levoruký kovář: konstrukce |
