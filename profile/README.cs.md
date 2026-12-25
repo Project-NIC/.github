@@ -360,6 +360,34 @@ nenechá topení zapnuté.
 
 ---
 
+# NIC-VZV
+
+<p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-VZV.jpg" width="300" alt="VZV"/></p>
+
+**Malý samostatný vysokozdvižný vozík, který sbírá plechovky** — sám je najde, jezdí po čarách
+hřiště a vozí je domů po dvou. Jeden robot, jedna velikost, tři verze podle ceny. Vzniká pro soutěž
+Ketchup House na Robotickém dni v Praze.
+
+→ **[Project-NIC/NIC-VZV](https://github.com/Project-NIC/NIC-VZV)** — 0.1, koncept: mechanika v modelu, zapojení desky navržené, programy popsané, zápas odsimulovaný na počítači; nic není postavené ani změřené
+
+<details>
+<summary><b>Verze a části</b> — levná, prostřední, drahá</summary>
+
+| část | co to je |
+|---|---|
+| [**levná**](https://github.com/Project-NIC/NIC-VZV/tree/main/cheap) | robot s 16 dálkoměry; rozhoduje procesor na desce |
+| [**prostřední**](https://github.com/Project-NIC/NIC-VZV/tree/main/middle) | robot s osmi lasery, každý po 64 bodech; rozhoduje procesor na desce |
+| [**drahá**](https://github.com/Project-NIC/NIC-VZV/blob/main/PRINCIPLE.md#what-the-expensive-one-sees) | robot se čtyřmi kamerami; rozhoduje počítač ROCK 5T |
+| [**deska**](https://github.com/Project-NIC/NIC-VZV/tree/main/board) | stejná ve všech třech, s STM32H562: čte čáry, řídí motory, hlídá baterii i robota |
+| **zdvih** | šroub, vidlice a dvě lišty, které vezmou plechovku pod horním lemem; zvedá, nesvírá |
+| **baterie** | dva články LiFePO4; stojí vzadu a vyvažují plechovky |
+
+</details>
+
+<br>
+
+---
+
 # NIC-SDK
 
 <p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-SDK.jpg" width="300" alt="SDK"/></p>

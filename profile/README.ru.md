@@ -363,6 +363,34 @@ Thread без облака. С завода кнопкам разрешено в
 
 ---
 
+# NIC-VZV
+
+<p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-VZV.jpg" width="300" alt="VZV"/></p>
+
+**Маленький автономный вилочный погрузчик, который собирает банки** — сам находит их, ездит по
+линиям поля и возит домой по две. Один робот, один размер, три версии с разной ценой. Создаётся
+для соревнования Ketchup House на Дне робототехники в Праге.
+
+→ **[Project-NIC/NIC-VZV](https://github.com/Project-NIC/NIC-VZV)** — 0.1, концепция: механика смоделирована, схема платы разработана, программы описаны, матч просчитан на ПК; ничего не построено и не измерено
+
+<details>
+<summary><b>Версии и части</b> — дешёвая, средняя, дорогая</summary>
+
+| часть | что это |
+|---|---|
+| [**дешёвая**](https://github.com/Project-NIC/NIC-VZV/tree/main/cheap) | робот с 16 дальномерами; решает процессор на плате |
+| [**средняя**](https://github.com/Project-NIC/NIC-VZV/tree/main/middle) | робот с восемью лазерами по 64 зоны; решает процессор на плате |
+| [**дорогая**](https://github.com/Project-NIC/NIC-VZV/blob/main/PRINCIPLE.md#what-the-expensive-one-sees) | робот с четырьмя камерами; решает компьютер ROCK 5T |
+| [**плата**](https://github.com/Project-NIC/NIC-VZV/tree/main/board) | одинаковая во всех трёх, с STM32H562: читает линии, управляет моторами, следит за батареей и роботом |
+| **подъёмник** | винт, вилы и две планки, которые берут банку под верхний ободок; поднимает, а не сжимает |
+| **батарея** | два элемента LiFePO4; стоят сзади и уравновешивают банки |
+
+</details>
+
+<br>
+
+---
+
 # NIC-SDK
 
 <p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-SDK.jpg" width="300" alt="SDK"/></p>
