@@ -367,20 +367,22 @@ the cells out or opening the box never leaves the heating on.
 <p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-VZV.jpg" width="300" alt="VZV"/></p>
 
 **A small autonomous forklift that collects cans** — it finds them by itself, drives along the lines
-of the field and brings them home two at a time. One robot, one size, three versions by price. Made
-for Ketchup House at the Robotic Day in Prague.
+of the field and brings them home two at a time. One robot, one size, three versions by price; and
+beside them the cheapest one, Dirt Cheap, which only pushes. Made for Ketchup House at the Robotic
+Day in Prague.
 
 → **[Project-NIC/NIC-VZV](https://github.com/Project-NIC/NIC-VZV)** — 0.1, a concept: the mechanics modelled, the circuit of the board worked out, the programs described, a match simulated on a PC; nothing built or measured
 
 <details>
-<summary><b>The versions and the parts</b> — cheap, middle, expensive</summary>
+<summary><b>The versions and the parts</b> — Dirt Cheap, cheap, middle, expensive</summary>
 
 | part | what it is |
 |---|---|
+| [**Dirt Cheap**](https://github.com/Project-NIC/NIC-VZV/tree/main/cheapest) | the cheapest version, a small robot of its own with an Arduino Nano and ready modules; it has no lift and pushes the cans home row by row |
 | [**cheap**](https://github.com/Project-NIC/NIC-VZV/tree/main/cheap) | the robot with 16 rangefinders; the processor on the board decides |
 | [**middle**](https://github.com/Project-NIC/NIC-VZV/tree/main/middle) | the robot with eight lasers of 64 zones each; the processor on the board decides |
 | [**expensive**](https://github.com/Project-NIC/NIC-VZV/blob/main/PRINCIPLE.md#what-the-expensive-one-sees) | the robot with four cameras; the computer ROCK 5T decides |
-| [**the board**](https://github.com/Project-NIC/NIC-VZV/tree/main/board) | the same in all three, with an STM32H562: reads the lines, runs the motors, guards the battery and the robot |
+| [**the board**](https://github.com/Project-NIC/NIC-VZV/tree/main/board) | the same in all three forklifts, with an STM32H562: reads the lines, runs the motors, guards the battery and the robot |
 | **the lift** | a screw, a fork and two rails that take a can under its rim; it lifts, it does not grip |
 | **the battery** | two LiFePO4 cells; they stand at the back and balance the cans |
 
