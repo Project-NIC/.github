@@ -50,7 +50,7 @@ a geomagnetické sítě a prohlížeč.
 řídicí jednotkou, přesnými hodinami, napájením a sběrnicemi a k němu jen ty měřicí moduly, které
 místo potřebuje. Moduly jdou přidat, odebrat nebo vyměnit a zbytek stanice zůstane stejný.
 
-→ **[Project-NIC/NIC-Heimdall](https://github.com/Project-NIC/NIC-Heimdall)** — 0.6, koncept: každá deska popsaná do poslední součástky, kód nad piny napsaný a otestovaný na počítači, zatím nic postaveno; Njord, vzdušná část, pomalé jednotky přes LoRa tam, kam kabel nedosáhne
+→ **[Project-NIC/NIC-Heimdall](https://github.com/Project-NIC/NIC-Heimdall)** — 0.6.1, koncept: každá deska popsaná do poslední součástky, kód nad piny napsaný a otestovaný na počítači, zatím nic postaveno; Njord, vzdušná část, pomalé jednotky přes LoRa tam, kam kabel nedosáhne
 
 <details>
 <summary><b>Skříň</b> — centrála, hodiny, napájení, karty, přenos</summary>
