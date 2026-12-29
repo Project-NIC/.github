@@ -129,19 +129,6 @@ site needs. A module can be added, removed or replaced, and the rest of the stat
 
 ---
 
-# NIC-BumbleBee <sub><i>Russian Power</i></sub>
-
-**The power side — NIC-FPLG, a crankshaft-free two-stroke linear engine:** two pistons on one rod
-with a tubular linear generator at its centre, running at mechanical resonance rather than at a
-controlled speed. ~3 kW mechanical, 1–1,5 kW electrical; **twinned in anti-phase** it cancels ~88 %
-of its own vibration.
-
-→ **[Project-NIC/NIC-BumbleBee](https://github.com/Project-NIC/NIC-BumbleBee)** — 0.5, a concept
-
-<br>
-
----
-
 # NIC-Strelka
 
 <p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-Strelka.jpg" width="300" alt="Strelka"/></p>

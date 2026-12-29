@@ -130,19 +130,6 @@
 
 ---
 
-# NIC-BumbleBee <sub><i>Russian Power</i></sub>
-
-**Энергетическая часть — NIC-FPLG, двухтактный линейный двигатель без коленчатого вала:** два
-поршня на одном штоке с трубчатым линейным генератором в центре, работающий в механическом
-резонансе, а не на регулируемых оборотах. ~3 kW механической мощности, 1–1,5 kW электрической;
-**спаренный в противофазе**, он гасит ~88 % собственной вибрации.
-
-→ **[Project-NIC/NIC-BumbleBee](https://github.com/Project-NIC/NIC-BumbleBee)** — 0.5, концепция
-
-<br>
-
----
-
 # NIC-Strelka
 
 <p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-Strelka.jpg" width="300" alt="Strelka"/></p>

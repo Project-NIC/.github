@@ -129,19 +129,6 @@ místo potřebuje. Moduly jdou přidat, odebrat nebo vyměnit a zbytek stanice z
 
 ---
 
-# NIC-BumbleBee <sub><i>Russian Power</i></sub>
-
-**Energetická část — NIC-FPLG, dvoutaktní lineární motor bez klikového hřídele:** dva písty na
-jedné ojnici s trubkovým lineárním generátorem uprostřed, běžící v mechanické rezonanci místo
-v řízených otáčkách. ~3 kW mechanicky, 1–1,5 kW elektricky; **zdvojený v protifázi** potlačí ~88 %
-vlastních vibrací.
-
-→ **[Project-NIC/NIC-BumbleBee](https://github.com/Project-NIC/NIC-BumbleBee)** — 0.5, koncept
-
-<br>
-
----
-
 # NIC-Strelka
 
 <p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-Strelka.jpg" width="300" alt="Strelka"/></p>
