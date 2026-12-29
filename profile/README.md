@@ -12,36 +12,6 @@
 
 ---
 
-# NIC-Arduino
-
-<p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-Arduino.jpg" width="300" alt="Arduino"/></p>
-
-**The storage, transport and viewer stack for small devices** — a crash-safe log format, optional
-compression and encryption, the bridges in and out, exporters for the seismic and geomagnetic
-networks, and a viewer.
-
-→ **[Project-NIC/NIC-Arduino](https://github.com/Project-NIC/NIC-Arduino)** — 1.2, closed: the final version
-
-<details>
-<summary><b>The modules</b> — eight</summary>
-
-| module | what it is |
-|---|---|
-| [**NIC-MLA**](https://github.com/Project-NIC/NIC-Arduino/tree/main/mla) | Matroshka Logging Archive — the base log format, one crash-safe file |
-| [**NIC-DMD**](https://github.com/Project-NIC/NIC-Arduino/tree/main/dmd) | Delta Markov Duda — optional compression |
-| [**NIC-KSF**](https://github.com/Project-NIC/NIC-Arduino/tree/main/ksf) | Kolmogorov Shannon Feistel — optional encryption |
-| [**NIC-GLUE-IN**](https://github.com/Project-NIC/NIC-Arduino/tree/main/glue-in) | write data into an MLA log |
-| [**NIC-GLUE-OUT**](https://github.com/Project-NIC/NIC-Arduino/tree/main/glue-out) | read and export an MLA log — CSV, SQLite, … |
-| [**NIC-MSEED**](https://github.com/Project-NIC/NIC-Arduino/tree/main/mseed) | an MLA log → miniSEED (ObsPy / SeisComP / FDSN) |
-| [**NIC-IAGA**](https://github.com/Project-NIC/NIC-Arduino/tree/main/iaga) | an MLA log → IAGA-2002 (INTERMAGNET / SuperMAG) |
-| [**NIC-VDE**](https://github.com/Project-NIC/NIC-Arduino/tree/main/vde) | Volkov Data Ecosystem — browse and export MLA logs |
-
-</details>
-
-<br>
-
----
-
 # NIC-Heimdall
 
 <p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-Heimdall.jpg" width="300" alt="Heimdall"/></p>
@@ -357,7 +327,7 @@ the cells out or opening the box never leaves the heating on.
 uses, written once and pinned by each project. First **MUF**, the record format: blocks of a
 sector, each with its CRC; streams at their own rates; every value described in the file itself.
 
-→ **[Project-NIC/NIC-SDK](https://github.com/Project-NIC/NIC-SDK)** — 0.5.4, a concept: MUF's core, its writer and reader in C and in Python, held to each other byte for byte; MUF to GPX; MLF and NRC, their cores in C and in Python; MUF and MLF to miniSEED and IAGA-2002; NRC's measuring tool; the boot log, one record for every unit; the modules for a unit on Nordic's nRF54 and nPM1300 — the PMIC, the light, the fuel gauge and the VBUS gate; more exporters and a viewer to come
+→ **[Project-NIC/NIC-SDK](https://github.com/Project-NIC/NIC-SDK)** — 0.5.5, a concept: MUF's core, its writer and reader in C and in Python, held to each other byte for byte; MUF to GPX; MLF and NRC, their cores in C and in Python; MUF and MLF to miniSEED and IAGA-2002; NRC's measuring tool; the boot log, one record for every unit; VMFE, the viewer of MUF and MLF files as one page for the browser; the modules for a unit on Nordic's nRF54 and nPM1300 — the PMIC, the light, the fuel gauge and the VBUS gate; more exporters to come
 
 <details>
 <summary><b>The parts</b></summary>
@@ -368,6 +338,7 @@ sector, each with its CRC; streams at their own rates; every value described in 
 | [**MLF**](https://github.com/Project-NIC/NIC-SDK/blob/main/MLF.md) | Matroshka Log File — the dynamic container beside MUF: records of any length, a codec per segment |
 | [**NRC**](https://github.com/Project-NIC/NIC-SDK/blob/main/NRC.md) | NIC Rice Codec — lossless integer series into one bit stream, no table |
 | [**The boot log**](https://github.com/Project-NIC/NIC-SDK/blob/main/BOOTLOG.md) | one record of 64 B for every start of every unit, the last 64 kept through power-off; read as the same text, a start a line |
+| [**VMFE**](https://github.com/Project-NIC/NIC-SDK/blob/main/VMFE.md) | Volkov Matroshka File Explorer — one HTML page that opens folders and MUF and MLF files in a browser, draws a record's values and writes them out as CSV or SQLite |
 | [**The nRF modules**](https://github.com/Project-NIC/NIC-SDK/blob/main/NRF.md) | the PMIC, the two-coloured light and the fuel gauge for a unit on Nordic's nRF54 and nPM1300; the VBUS gate for its MCUboot |
 
 </details>

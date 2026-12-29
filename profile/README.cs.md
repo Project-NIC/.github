@@ -12,36 +12,6 @@
 
 ---
 
-# NIC-Arduino
-
-<p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-Arduino.jpg" width="300" alt="Arduino"/></p>
-
-**Software pro ukládání, přenos a prohlížení dat z malých zařízení** — formát záznamu odolný proti
-výpadku, volitelná komprese a šifrování, mosty dovnitř a ven, exportéry pro seismické
-a geomagnetické sítě a prohlížeč.
-
-→ **[Project-NIC/NIC-Arduino](https://github.com/Project-NIC/NIC-Arduino)** — 1.2, uzavřeno: finální verze
-
-<details>
-<summary><b>Moduly</b> — osm</summary>
-
-| modul | co to je |
-|---|---|
-| [**NIC-MLA**](https://github.com/Project-NIC/NIC-Arduino/tree/main/mla) | Matroshka Logging Archive — základní formát záznamu, jeden soubor odolný proti výpadku |
-| [**NIC-DMD**](https://github.com/Project-NIC/NIC-Arduino/tree/main/dmd) | Delta Markov Duda — volitelná komprese |
-| [**NIC-KSF**](https://github.com/Project-NIC/NIC-Arduino/tree/main/ksf) | Kolmogorov Shannon Feistel — volitelné šifrování |
-| [**NIC-GLUE-IN**](https://github.com/Project-NIC/NIC-Arduino/tree/main/glue-in) | zápis dat do záznamu MLA |
-| [**NIC-GLUE-OUT**](https://github.com/Project-NIC/NIC-Arduino/tree/main/glue-out) | čtení a export záznamu MLA — CSV, SQLite, … |
-| [**NIC-MSEED**](https://github.com/Project-NIC/NIC-Arduino/tree/main/mseed) | záznam MLA → miniSEED (ObsPy / SeisComP / FDSN) |
-| [**NIC-IAGA**](https://github.com/Project-NIC/NIC-Arduino/tree/main/iaga) | záznam MLA → IAGA-2002 (INTERMAGNET / SuperMAG) |
-| [**NIC-VDE**](https://github.com/Project-NIC/NIC-Arduino/tree/main/vde) | Volkov Data Ecosystem — procházení a export záznamů MLA |
-
-</details>
-
-<br>
-
----
-
 # NIC-Heimdall
 
 <p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-Heimdall.jpg" width="300" alt="Heimdall"/></p>
@@ -356,7 +326,7 @@ projektů: napsané jednou, každý projekt si připne svou verzi. Jako první *
 bloky o velikosti sektoru, každý se svým CRC; proudy s vlastní rychlostí; každá hodnota popsaná
 přímo v souboru.
 
-→ **[Project-NIC/NIC-SDK](https://github.com/Project-NIC/NIC-SDK)** — 0.5.4, koncept: jádro MUF, jeho zapisovač a čtečka v C i v Pythonu, navzájem shodné bajt po bajtu; převod do GPX; MLF a NRC, jejich jádra v C i v Pythonu; MUF a MLF do miniSEED a IAGA-2002; měřicí nástroj NRC; bootlog, jeden záznam pro každou jednotku; moduly pro jednotku na Nordic nRF54 a nPM1300 — PMIC, světlo, palivoměr a hlídání VBUS; další exporty a prohlížeč přijdou
+→ **[Project-NIC/NIC-SDK](https://github.com/Project-NIC/NIC-SDK)** — 0.5.5, koncept: jádro MUF, jeho zapisovač a čtečka v C i v Pythonu, navzájem shodné bajt po bajtu; převod do GPX; MLF a NRC, jejich jádra v C i v Pythonu; MUF a MLF do miniSEED a IAGA-2002; měřicí nástroj NRC; bootlog, jeden záznam pro každou jednotku; VMFE, prohlížení souborů MUF a MLF jako jedna stránka HTML; moduly pro jednotku na Nordic nRF54 a nPM1300 — PMIC, světlo, palivoměr a hlídání VBUS; další exporty přijdou
 
 <details>
 <summary><b>Části</b></summary>
@@ -367,6 +337,7 @@ přímo v souboru.
 | [**MLF**](https://github.com/Project-NIC/NIC-SDK/blob/main/MLF.md) | Matroshka Log File — dynamický kontejner vedle MUF: záznamy libovolné délky, kodek pro každý segment |
 | [**NRC**](https://github.com/Project-NIC/NIC-SDK/blob/main/NRC.md) | NIC Rice Codec — bezeztrátové celočíselné řady do jednoho bitového proudu, bez tabulky |
 | [**Bootlog**](https://github.com/Project-NIC/NIC-SDK/blob/main/BOOTLOG.md) | jeden záznam 64 B na každý start každé jednotky, posledních 64 přežije vypnutí; čte se jako stejný text, start na řádek |
+| [**VMFE**](https://github.com/Project-NIC/NIC-SDK/blob/main/VMFE.md) | Volkov Matroshka File Explorer — jedna stránka HTML, která v prohlížeči otevírá složky a soubory MUF a MLF, hodnoty záznamu kreslí a zapisuje je jako CSV nebo SQLite |
 | [**Moduly nRF**](https://github.com/Project-NIC/NIC-SDK/blob/main/NRF.md) | PMIC, dvoubarevné světlo a palivoměr baterie pro jednotku na Nordic nRF54 a nPM1300; hlídání VBUS pro její MCUboot |
 
 </details>

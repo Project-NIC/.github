@@ -12,36 +12,6 @@
 
 ---
 
-# NIC-Arduino
-
-<p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-Arduino.jpg" width="300" alt="Arduino"/></p>
-
-**Программный стек хранения, передачи и просмотра данных для малых устройств** — формат журнала,
-устойчивый к сбоям, необязательные сжатие и шифрование, мосты на вход и выход, экспортёры для
-сейсмических и геомагнитных сетей и просмотрщик.
-
-→ **[Project-NIC/NIC-Arduino](https://github.com/Project-NIC/NIC-Arduino)** — 1.2, закрыто: окончательная версия
-
-<details>
-<summary><b>Модули</b> — восемь</summary>
-
-| модуль | что это |
-|---|---|
-| [**NIC-MLA**](https://github.com/Project-NIC/NIC-Arduino/tree/main/mla) | Matroshka Logging Archive — базовый формат журнала, один устойчивый к сбоям файл |
-| [**NIC-DMD**](https://github.com/Project-NIC/NIC-Arduino/tree/main/dmd) | Delta Markov Duda — необязательное сжатие |
-| [**NIC-KSF**](https://github.com/Project-NIC/NIC-Arduino/tree/main/ksf) | Kolmogorov Shannon Feistel — необязательное шифрование |
-| [**NIC-GLUE-IN**](https://github.com/Project-NIC/NIC-Arduino/tree/main/glue-in) | запись данных в журнал MLA |
-| [**NIC-GLUE-OUT**](https://github.com/Project-NIC/NIC-Arduino/tree/main/glue-out) | чтение и экспорт журнала MLA — CSV, SQLite, … |
-| [**NIC-MSEED**](https://github.com/Project-NIC/NIC-Arduino/tree/main/mseed) | журнал MLA → miniSEED (ObsPy / SeisComP / FDSN) |
-| [**NIC-IAGA**](https://github.com/Project-NIC/NIC-Arduino/tree/main/iaga) | журнал MLA → IAGA-2002 (INTERMAGNET / SuperMAG) |
-| [**NIC-VDE**](https://github.com/Project-NIC/NIC-Arduino/tree/main/vde) | Volkov Data Ecosystem — просмотр и экспорт журналов MLA |
-
-</details>
-
-<br>
-
----
-
 # NIC-Heimdall
 
 <p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-Heimdall.jpg" width="300" alt="Heimdall"/></p>
@@ -359,7 +329,7 @@ Thread без облака. С завода кнопкам разрешено в
 формат записи: блоки размером с сектор, каждый со своим CRC; потоки со своей частотой; каждое
 значение описано в самом файле.
 
-→ **[Project-NIC/NIC-SDK](https://github.com/Project-NIC/NIC-SDK)** — 0.5.4, концепция: ядро MUF, запись и чтение на C и на Python, совпадающие байт в байт; экспорт в GPX; MLF и NRC, их ядра на C и на Python; MUF и MLF в miniSEED и IAGA-2002; измерительный инструмент NRC; журнал загрузки, одна запись для каждого устройства; модули для устройства на Nordic nRF54 и nPM1300 — PMIC, светодиод, указатель заряда и проверка VBUS; другие экспорты и просмотр — впереди
+→ **[Project-NIC/NIC-SDK](https://github.com/Project-NIC/NIC-SDK)** — 0.5.5, концепция: ядро MUF, запись и чтение на C и на Python, совпадающие байт в байт; экспорт в GPX; MLF и NRC, их ядра на C и на Python; MUF и MLF в miniSEED и IAGA-2002; измерительный инструмент NRC; журнал загрузки, одна запись для каждого устройства; VMFE, просмотр файлов MUF и MLF одной страницей HTML; модули для устройства на Nordic nRF54 и nPM1300 — PMIC, светодиод, указатель заряда и проверка VBUS; другие экспорты — впереди
 
 <details>
 <summary><b>Части</b></summary>
@@ -370,6 +340,7 @@ Thread без облака. С завода кнопкам разрешено в
 | [**MLF**](https://github.com/Project-NIC/NIC-SDK/blob/main/MLF.md) | Matroshka Log File — динамический контейнер рядом с MUF: записи любой длины, кодек на каждый сегмент |
 | [**NRC**](https://github.com/Project-NIC/NIC-SDK/blob/main/NRC.md) | NIC Rice Codec — целочисленные ряды без потерь в один битовый поток, без таблицы |
 | [**Журнал загрузки**](https://github.com/Project-NIC/NIC-SDK/blob/main/BOOTLOG.md) | одна запись 64 Б на каждый запуск каждого устройства, последние 64 сохраняются при отключении питания; читается как один и тот же текст, запуск — строка |
+| [**VMFE**](https://github.com/Project-NIC/NIC-SDK/blob/main/VMFE.md) | Volkov Matroshka File Explorer — одна страница HTML, которая открывает в браузере папки и файлы MUF и MLF, рисует значения записи и сохраняет их в CSV или SQLite |
 | [**Модули nRF**](https://github.com/Project-NIC/NIC-SDK/blob/main/NRF.md) | PMIC, двухцветный светодиод и указатель заряда батареи для устройства на Nordic nRF54 и nPM1300; проверка VBUS для его MCUboot |
 
 </details>
