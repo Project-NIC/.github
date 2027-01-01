@@ -338,12 +338,12 @@ Thread без облака. С завода кнопкам разрешено в
 
 | часть | что это |
 |---|---|
-| [**Костюм**](https://github.com/Project-NIC/NIC-Lampyris/tree/main/suit) | главный блок на спине, аккумуляторы на поясе и семь частей тела, у каждой своя плата; 44 пластины, 162 приёмника |
-| [**Оружие**](https://github.com/Project-NIC/NIC-Lampyris/tree/main/guns) | пистолет, обрез, штурмовая винтовка, снайперская винтовка с затвором; плата у всех одна |
-| [**Взрывчатка**](https://github.com/Project-NIC/NIC-Lampyris/tree/main/explosives) | граната, нажимная мина, мина с растяжкой, заряд с ручным пультом; взрыв — тоже свет, и перегородка его останавливает |
-| [**Флаг**](https://github.com/Project-NIC/NIC-Lampyris/tree/main/flag) | светится цветом своей команды, знает, кто его несёт и на месте ли он |
-| [**Башня**](https://github.com/Project-NIC/NIC-Lampyris/tree/main/tower) | ищет игроков радаром, поворачивается и стреляет; кольцо вокруг неё нужно, чтобы её можно было сбить |
-| [**Арена**](https://github.com/Project-NIC/NIC-Lampyris/tree/main/arena) | от 5 до 128 якорей на потолке, их коммутатор и небольшой сервер; [на улице](https://github.com/Project-NIC/NIC-Lampyris/blob/main/arena/README.md#outdoors) якоря без кабеля |
+| [**Костюм**](https://github.com/Project-NIC/NIC-Lampyris/blob/main/suit/README.ru.md) | главный блок на спине, аккумуляторы на поясе и семь частей тела, у каждой своя плата; 44 пластины, 162 приёмника |
+| [**Оружие**](https://github.com/Project-NIC/NIC-Lampyris/blob/main/guns/README.ru.md) | пистолет, обрез, штурмовая винтовка, снайперская винтовка с затвором; плата у всех одна |
+| [**Взрывчатка**](https://github.com/Project-NIC/NIC-Lampyris/blob/main/explosives/README.ru.md) | граната, нажимная мина, мина с растяжкой, заряд с ручным пультом; взрыв — тоже свет, и перегородка его останавливает |
+| [**Флаг**](https://github.com/Project-NIC/NIC-Lampyris/blob/main/flag/README.ru.md) | светится цветом своей команды, знает, кто его несёт и на месте ли он |
+| [**Башня**](https://github.com/Project-NIC/NIC-Lampyris/blob/main/tower/README.ru.md) | ищет игроков радаром, поворачивается и стреляет; кольцо вокруг неё нужно, чтобы её можно было сбить |
+| [**Арена**](https://github.com/Project-NIC/NIC-Lampyris/blob/main/arena/README.ru.md) | от 5 до 128 якорей на потолке, их коммутатор и небольшой сервер; [на улице](https://github.com/Project-NIC/NIC-Lampyris/blob/main/arena/README.ru.md#на-улице) якоря без кабеля |
 
 </details>
 
