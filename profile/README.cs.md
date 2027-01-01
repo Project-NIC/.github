@@ -317,6 +317,35 @@ nenechá topení zapnuté.
 
 ---
 
+# NIC-Lampyris
+
+<p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-Lampyris.jpg" width="300" alt="Lampyris"/></p>
+
+**Laser game do haly, kterou si může postavit každý** — hráči mají oblek a zbraň jako v dnešní laser
+game a hra navíc ví, kam kdo dostal zásah a kde v hale zrovna je. Zásah přenáší infračervené světlo,
+polohu a společný čas rádio UWB. Oblek se skládá z částí, od hrudi a zad až po celé tělo; dají se
+přidat granáty, miny, vlajky a věž, která střílí sama.
+
+→ **[Project-NIC/NIC-Lampyris](https://github.com/Project-NIC/NIC-Lampyris)** — 0.1, koncept: první verze na papíře, každá věc má bloky a seznam součástek, zprávy a registry jsou domluvené, výpočty jsou skripty; jestli bude svítit zbraň, nebo oblek, nechává na těch, kdo hrají; nic není postavené, změřené ani naprogramované a prosí se o pomoc
+
+<details>
+<summary><b>Části</b> — oblek, zbraně, výbušniny, vlajka, věž, aréna</summary>
+
+| část | co to je |
+|---|---|
+| [**Oblek**](https://github.com/Project-NIC/NIC-Lampyris/blob/main/suit/README.cs.md) | hlavní jednotka na zádech, baterky na opasku a sedm částí těla, každá se svou deskou; 44 plátů, 162 čidel |
+| [**Zbraně**](https://github.com/Project-NIC/NIC-Lampyris/blob/main/guns/README.cs.md) | pistole, upilovaná brokovnice, útočná puška a odstřelovací puška se závěrem; všechny mají stejnou desku |
+| [**Výbušniny**](https://github.com/Project-NIC/NIC-Lampyris/blob/main/explosives/README.cs.md) | granát, nášlapná mina, mina s lankem a nálož s ručním odpalovačem; i výbuch je světlo a přepážka ho zastaví |
+| [**Vlajka**](https://github.com/Project-NIC/NIC-Lampyris/blob/main/flag/README.cs.md) | svítí barvou svého týmu, ví, kdo ji nese a jestli je doma |
+| [**Věž**](https://github.com/Project-NIC/NIC-Lampyris/blob/main/tower/README.cs.md) | hledá hráče radarem, otáčí se a střílí; kroužek kolem ní je na to, aby se dala sestřelit |
+| [**Aréna**](https://github.com/Project-NIC/NIC-Lampyris/blob/main/arena/README.cs.md) | 5 až 128 Anchorů na stropě, jejich switch a malý server |
+
+</details>
+
+<br>
+
+---
+
 # NIC-SDK
 
 <p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-SDK.jpg" width="300" alt="SDK"/></p>

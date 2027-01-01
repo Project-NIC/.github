@@ -319,6 +319,36 @@ the cells out or opening the box never leaves the heating on.
 
 ---
 
+# NIC-Lampyris
+
+<p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-Lampyris.jpg" width="300" alt="Lampyris"/></p>
+
+**A laser game for a hall that anybody can build** — the players have a suit and a gun as in the
+laser games of today, and the game knows besides where on the body somebody was hit and where in the
+hall he is. A hit is carried by infrared light, the place and the common time by radio, UWB. The
+suit is put together from parts, from the chest and the back up to the whole body; grenades, mines,
+flags and a tower that shoots by itself can be added.
+
+→ **[Project-NIC/NIC-Lampyris](https://github.com/Project-NIC/NIC-Lampyris)** — 0.1, a concept: a first version on paper, every thing with its blocks and its list of parts, the messages and the registers agreed, the sums as scripts; whether the gun shines or the suit is left to those who play; nothing built, measured or programmed, and help is asked for
+
+<details>
+<summary><b>The parts</b> — the suit, the guns, the explosives, the flag, the tower, the arena</summary>
+
+| part | what it is |
+|---|---|
+| [**The suit**](https://github.com/Project-NIC/NIC-Lampyris/tree/main/suit) | the main unit on the back, the cells on a belt and seven parts of the body, each with a board of its own; 44 plates, 162 sensors |
+| [**The guns**](https://github.com/Project-NIC/NIC-Lampyris/tree/main/guns) | pistol, sawn-off shotgun, assault rifle, sniper rifle with a bolt; one board for all |
+| [**The explosives**](https://github.com/Project-NIC/NIC-Lampyris/tree/main/explosives) | grenade, pressure mine, tripwire mine, remote charge with its hand transmitter; the blast is light too, a partition stops it |
+| [**The flag**](https://github.com/Project-NIC/NIC-Lampyris/tree/main/flag) | shines in the colour of its team, knows who carries it and whether it is at home |
+| [**The tower**](https://github.com/Project-NIC/NIC-Lampyris/tree/main/tower) | finds the players by radar, turns and shoots; a ring round it is there to shoot it down |
+| [**The arena**](https://github.com/Project-NIC/NIC-Lampyris/tree/main/arena) | 5 to 128 anchors on the ceiling, their switch and a small server |
+
+</details>
+
+<br>
+
+---
+
 # NIC-SDK
 
 <p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-SDK.jpg" width="300" alt="SDK"/></p>
