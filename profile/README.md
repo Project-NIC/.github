@@ -323,13 +323,12 @@ the cells out or opening the box never leaves the heating on.
 
 <p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-Lampyris.jpg" width="300" alt="Lampyris"/></p>
 
-**A laser game for a hall and for outdoors that anybody can build** — the players have a suit and a
-gun as in the laser games of today, and the game knows besides where on the body somebody was hit
-and where in the hall he is. A hit is carried by infrared light, the place and the common time by
-radio, UWB. The suit is put together from parts, from the chest and the back up to the whole body;
-grenades, mines, flags and a tower that shoots by itself can be added. Outdoors the same anchors
-hang in the trees on a battery, joined by Wi-Fi, and the place and the time come from GPS on the
-helmet.
+**A free project: laser tag for a hall and for outdoors** — the players have a suit and a gun, as in
+today's laser tag, and the game also knows where on the body each hit landed and where every player
+is. A hit is carried by infrared light, the place and the common time by radio, UWB. The suit is put
+together from parts, from the chest and the back up to the whole body; grenades, mines, flags and a
+tower that shoots by itself can be added. Outdoors the same anchors hang in the trees on a battery,
+joined by Wi-Fi, and the place and the time come from GPS on the helmet.
 
 → **[Project-NIC/NIC-Lampyris](https://github.com/Project-NIC/NIC-Lampyris)** — 0.1, a concept: a first version on paper, every thing with its blocks and its list of parts, the messages and the registers agreed, the sums as scripts; whether the gun shines or the suit is left to those who play; nothing built, measured or programmed, and help is asked for
 

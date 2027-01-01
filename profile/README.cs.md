@@ -321,11 +321,11 @@ nenechá topení zapnuté.
 
 <p align="center"><img src="https://github.com/Project-NIC/.github/raw/main/profile/NIC-Lampyris.jpg" width="300" alt="Lampyris"/></p>
 
-**Laser game do haly i ven, kterou si může postavit každý** — hráči mají oblek a zbraň jako v dnešní
-laser game a hra navíc ví, kam kdo dostal zásah a kde v hale zrovna je. Zásah přenáší infračervené
-světlo, polohu a společný čas rádio UWB. Oblek se skládá z částí, od hrudi a zad až po celé tělo;
-dají se přidat granáty, miny, vlajky a věž, která střílí sama. Venku visí stejné Anchory na
-stromech, mají baterku a spojuje je Wi-Fi; polohu a čas tam dává GPS na helmě.
+**Free projekt: laser game do haly i ven** — hráči mají oblek a zbraň jako v dnešní laser game a hra
+navíc ví, kam kdo dostal zásah a kde zrovna je. Zásah přenáší infračervené světlo, polohu a společný
+čas rádio UWB. Oblek se skládá z částí, od hrudi a zad až po celé tělo; dají se přidat granáty,
+miny, vlajky a věž, která střílí sama. Venku visí stejné Anchory na stromech, mají baterku a spojuje
+je Wi-Fi; polohu a čas tam dává GPS na helmě.
 
 → **[Project-NIC/NIC-Lampyris](https://github.com/Project-NIC/NIC-Lampyris)** — 0.1, koncept: první verze na papíře, každá věc má bloky a seznam součástek, zprávy a registry jsou domluvené, výpočty jsou skripty; jestli bude svítit zbraň, nebo oblek, nechává na těch, kdo hrají; nic není postavené, změřené ani naprogramované a prosí se o pomoc
 
