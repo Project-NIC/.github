@@ -20,7 +20,7 @@
 with the head, a precise clock, the power and the buses, and only the measuring modules that the
 site needs. A module can be added, removed or replaced, and the rest of the station stays as it is.
 
-→ **[Project-NIC/NIC-Heimdall](https://github.com/Project-NIC/NIC-Heimdall)** — 0.6.1, a concept: every board described to the part, the code above the pins written and tested on a PC, nothing built yet; Njord, the air part, slow units beyond a cable's reach over LoRa
+→ **[Project-NIC/NIC-Heimdall](https://github.com/Project-NIC/NIC-Heimdall)** — 0.6.2, a concept: every board described to the part, the code above the pins written and tested on a PC, nothing built yet; Njord, the air part, slow units beyond a cable's reach over LoRa
 
 <details>
 <summary><b>The enclosure</b> — the head, the clock, the power, the cards, the transport</summary>
